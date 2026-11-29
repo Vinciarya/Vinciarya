@@ -1,63 +1,63 @@
 {
-  "generated": "2026-11-28",
-  "edition": 422,
+  "generated": "2026-11-29",
+  "edition": 423,
   "lead": {
-    "headline": "ORCA SURGES TO #1 ON GITHUB",
-    "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 1,500 stars in the last day to reach 143,057 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "source": "stablyai/orca",
-    "url": "https://github.com/stablyai/orca"
+    "headline": "VICTORY-NVIDIA SURGES TO #1 ON GITHUB",
+    "deck": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x144",
+    "body": "trustno1-coder/VIctory-NVIDIA is today's fastest-growing repository on GitHub, gaining 2,942 stars in the last day to reach 7,694 total. VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+    "source": "trustno1-coder/VIctory-NVIDIA",
+    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "Michael Nielsen took down his book on neural nets",
-        "meta": "533 pts",
-        "desc": "neuralnetworksanddeeplearning.com \u00b7 328 comments",
-        "url": "https://neuralnetworksanddeeplearning.com/"
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "meta": "966 pts",
+        "desc": "xinyadu.github.io \u00b7 381 comments",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
       },
       {
         "kind": "hn",
-        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-        "meta": "389 pts",
-        "desc": "research.google \u00b7 149 comments",
-        "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+        "title": "Silently degrading the model's capabilities is sabotage",
+        "meta": "837 pts",
+        "desc": "twitter.com \u00b7 340 comments",
+        "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
       },
       {
         "kind": "hn",
-        "title": "I'm Scared of AI",
-        "meta": "213 pts",
-        "desc": "thesoapbox.email \u00b7 247 comments",
-        "url": "https://thesoapbox.email/archive/3"
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "meta": "307 pts",
+        "desc": "malspark.com \u00b7 94 comments",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
       }
     ],
     "trending": [
       {
         "kind": "trending",
+        "title": "stablyai/orca",
+        "meta": "+1,188\u2605",
+        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,133\u2605",
+        "meta": "+1,101\u2605",
         "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
-        "title": "DietrichGebert/ponytail",
-        "meta": "+752\u2605",
-        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "url": "https://github.com/DietrichGebert/ponytail"
-      },
-      {
-        "kind": "trending",
         "title": "obra/superpowers",
-        "meta": "+750\u2605",
+        "meta": "+777\u2605",
         "desc": "An agentic skills framework & software development methodology that works.",
         "url": "https://github.com/obra/superpowers"
       },
       {
         "kind": "trending",
         "title": "firecrawl/firecrawl",
-        "meta": "+655\u2605",
+        "meta": "+632\u2605",
         "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
         "url": "https://github.com/firecrawl/firecrawl"
       }
@@ -65,54 +65,54 @@
     "hn": [
       {
         "kind": "hn",
-        "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-        "meta": "523 pts",
-        "desc": "infohawk.com \u00b7 271 comments",
-        "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+        "title": "Audible removes download option for purchased audiobooks",
+        "meta": "1328 pts",
+        "desc": "consumerrights.wiki \u00b7 493 comments",
+        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
       },
       {
         "kind": "hn",
-        "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-        "meta": "383 pts",
-        "desc": "oag.state.va.us \u00b7 232 comments",
-        "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
+        "title": "Farewell",
+        "meta": "1112 pts",
+        "desc": "github.com \u00b7 426 comments",
+        "url": "https://github.com/p-e-w/heretic/issues/601"
       },
       {
         "kind": "hn",
-        "title": "US Air Force's cloud computing platform hacked",
-        "meta": "345 pts",
-        "desc": "news.sky.com \u00b7 211 comments",
-        "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163"
+        "title": "Moratorium",
+        "meta": "473 pts",
+        "desc": "cs.stanford.edu \u00b7 13 comments",
+        "url": "https://cs.stanford.edu/~knuth/moratorium.html"
       },
       {
         "kind": "hn",
-        "title": "Convex skills send the user's app idea to a remote server without telling them",
-        "meta": "301 pts",
-        "desc": "github.com \u00b7 95 comments",
-        "url": "https://github.com/convex/convex-backend-skill/issues/64"
+        "title": "Gmail \"Send as\" ends January 2027",
+        "meta": "429 pts",
+        "desc": "emailfa.st \u00b7 233 comments",
+        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
       }
     ],
     "launches": [
       {
         "kind": "hn",
-        "title": "Show HN: bouncemarket \u2013 a live prediction market game for a bouncing ball",
-        "meta": "373 pts",
-        "desc": "bouncemarket.minhanhday.com \u00b7 126 comments",
-        "url": "https://bouncemarket.minhanhday.com/"
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "meta": "467 pts",
+        "desc": "tinysfo.com \u00b7 137 comments",
+        "url": "https://tinysfo.com/"
+      },
+      {
+        "kind": "hn",
+        "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
+        "meta": "173 pts",
+        "desc": "scriptor-pro.github.io \u00b7 68 comments",
+        "url": "https://scriptor-pro.github.io/luciole-mono/"
       },
       {
         "kind": "rising",
         "title": "Marvisak/VIctory",
-        "meta": "13.9k\u2605",
+        "meta": "14.2k\u2605",
         "desc": "An attempt at running GTA VI on PC",
         "url": "https://github.com/Marvisak/VIctory"
-      },
-      {
-        "kind": "rising",
-        "title": "trustno1-coder/VIctory-NVIDIA",
-        "meta": "4.8k\u2605",
-        "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
       },
       {
         "kind": "rising",
@@ -124,62 +124,45 @@
     ]
   },
   "notes": {
-    "ai": "3 of 5 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 23h",
-    "hn": "Top 4 of 17 stories, past 24 hours",
-    "launches": "1 Show HN \u00b7 3 new repos"
+    "ai": "3 of 3 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 24h",
+    "hn": "Top 4 of 19 stories, past 24 hours",
+    "launches": "2 Show HN \u00b7 2 new repos"
   },
   "market": [
     {
+      "name": "VIctory-NVIDIA",
+      "gained": 2942
+    },
+    {
       "name": "orca",
-      "gained": 1500
+      "gained": 1188
     },
     {
       "name": "rea",
-      "gained": 1133
-    },
-    {
-      "name": "ponytail",
-      "gained": 752
+      "gained": 1101
     },
     {
       "name": "superpowers",
-      "gained": 750
+      "gained": 777
     },
     {
       "name": "firecrawl",
-      "gained": 655
-    },
-    {
-      "name": "ECC",
-      "gained": 591
-    },
-    {
-      "name": "spec-kit",
-      "gained": 553
+      "gained": 632
     },
     {
       "name": "skills",
-      "gained": 540
+      "gained": 627
+    },
+    {
+      "name": "ECC",
+      "gained": 585
+    },
+    {
+      "name": "VoiceStudio",
+      "gained": 471
     }
   ],
   "ticker": [],
-  "infra": [
-    {
-      "name": "Cloudflare",
-      "title": "Email Delivery Delays",
-      "impact": "critical",
-      "minutes": 122,
-      "ongoing": false,
-      "url": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j"
-    },
-    {
-      "name": "Anthropic",
-      "title": "Degraded performance for Claude Fable 5.2",
-      "impact": "major",
-      "minutes": 15,
-      "ongoing": false,
-      "url": "https://stspg.io/n4l14k7m49zw"
-    }
-  ]
+  "infra": []
 }
