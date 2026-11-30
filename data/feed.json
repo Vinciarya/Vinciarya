@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-29",
-  "edition": 423,
+  "generated": "2026-11-30",
+  "edition": 424,
   "lead": {
     "headline": "VICTORY-NVIDIA SURGES TO #1 ON GITHUB",
     "deck": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x144",
-    "body": "trustno1-coder/VIctory-NVIDIA is today's fastest-growing repository on GitHub, gaining 2,942 stars in the last day to reach 7,694 total. VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+    "body": "trustno1-coder/VIctory-NVIDIA is today's fastest-growing repository on GitHub, gaining 2,416 stars in the last day to reach 10,110 total. VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
     "source": "trustno1-coder/VIctory-NVIDIA",
     "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
   },
@@ -12,107 +12,107 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "meta": "966 pts",
-        "desc": "xinyadu.github.io \u00b7 381 comments",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        "title": "Google account banned due to Gemini usage?",
+        "meta": "582 pts",
+        "desc": "twitter.com \u00b7 369 comments",
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581"
       },
       {
         "kind": "hn",
-        "title": "Silently degrading the model's capabilities is sabotage",
-        "meta": "837 pts",
-        "desc": "twitter.com \u00b7 340 comments",
-        "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "meta": "464 pts",
+        "desc": "twitter.com \u00b7 403 comments",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
       },
       {
         "kind": "hn",
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "meta": "307 pts",
-        "desc": "malspark.com \u00b7 94 comments",
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+        "title": "Claude and I found a dwarf planet candidate",
+        "meta": "388 pts",
+        "desc": "joshuawolk.com \u00b7 151 comments",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "stablyai/orca",
-        "meta": "+1,188\u2605",
+        "meta": "+2,152\u2605",
         "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "url": "https://github.com/stablyai/orca"
       },
       {
         "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,101\u2605",
+        "meta": "+1,413\u2605",
         "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
         "title": "obra/superpowers",
-        "meta": "+777\u2605",
+        "meta": "+892\u2605",
         "desc": "An agentic skills framework & software development methodology that works.",
         "url": "https://github.com/obra/superpowers"
       },
       {
         "kind": "trending",
-        "title": "firecrawl/firecrawl",
-        "meta": "+632\u2605",
-        "desc": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-        "url": "https://github.com/firecrawl/firecrawl"
+        "title": "mattpocock/skills",
+        "meta": "+884\u2605",
+        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+        "url": "https://github.com/mattpocock/skills"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "Audible removes download option for purchased audiobooks",
-        "meta": "1328 pts",
-        "desc": "consumerrights.wiki \u00b7 493 comments",
-        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+        "title": "Why I can't sell you a \u20ac1 email inbox",
+        "meta": "863 pts",
+        "desc": "jannis.io \u00b7 393 comments",
+        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
       },
       {
         "kind": "hn",
-        "title": "Farewell",
-        "meta": "1112 pts",
-        "desc": "github.com \u00b7 426 comments",
-        "url": "https://github.com/p-e-w/heretic/issues/601"
+        "title": "Banned from Google?",
+        "meta": "617 pts",
+        "desc": "bannedfromgoogle.com \u00b7 310 comments",
+        "url": "https://bannedfromgoogle.com/"
       },
       {
         "kind": "hn",
-        "title": "Moratorium",
-        "meta": "473 pts",
-        "desc": "cs.stanford.edu \u00b7 13 comments",
-        "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+        "title": "If you want failover to work well, use it often",
+        "meta": "428 pts",
+        "desc": "bencane.com \u00b7 114 comments",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/"
       },
       {
         "kind": "hn",
-        "title": "Gmail \"Send as\" ends January 2027",
-        "meta": "429 pts",
-        "desc": "emailfa.st \u00b7 233 comments",
-        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+        "title": "Your family should have a shared two-factor authentication code",
+        "meta": "380 pts",
+        "desc": "shkspr.mobi \u00b7 133 comments",
+        "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
       }
     ],
     "launches": [
       {
-        "kind": "hn",
-        "title": "Show HN: I made a tiny live replica of SFO",
-        "meta": "467 pts",
-        "desc": "tinysfo.com \u00b7 137 comments",
-        "url": "https://tinysfo.com/"
-      },
-      {
-        "kind": "hn",
-        "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
-        "meta": "173 pts",
-        "desc": "scriptor-pro.github.io \u00b7 68 comments",
-        "url": "https://scriptor-pro.github.io/luciole-mono/"
+        "kind": "rising",
+        "title": "nexu-io/opengame",
+        "meta": "3.9k\u2605",
+        "desc": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "url": "https://github.com/nexu-io/opengame"
       },
       {
         "kind": "rising",
-        "title": "Marvisak/VIctory",
-        "meta": "14.2k\u2605",
-        "desc": "An attempt at running GTA VI on PC",
-        "url": "https://github.com/Marvisak/VIctory"
+        "title": "alesha-pro/llm.asm",
+        "meta": "3.9k\u2605",
+        "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "url": "https://github.com/alesha-pro/llm.asm"
+      },
+      {
+        "kind": "rising",
+        "title": "Reukix/Reloc",
+        "meta": "3.8k\u2605",
+        "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "url": "https://github.com/Reukix/Reloc"
       },
       {
         "kind": "rising",
@@ -124,43 +124,43 @@
     ]
   },
   "notes": {
-    "ai": "3 of 3 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 24h",
-    "hn": "Top 4 of 19 stories, past 24 hours",
-    "launches": "2 Show HN \u00b7 2 new repos"
+    "ai": "3 of 4 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 25h",
+    "hn": "Top 4 of 20 stories, past 24 hours",
+    "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
       "name": "VIctory-NVIDIA",
-      "gained": 2942
+      "gained": 2416
     },
     {
       "name": "orca",
-      "gained": 1188
+      "gained": 2152
     },
     {
       "name": "rea",
-      "gained": 1101
+      "gained": 1413
     },
     {
       "name": "superpowers",
-      "gained": 777
-    },
-    {
-      "name": "firecrawl",
-      "gained": 632
+      "gained": 892
     },
     {
       "name": "skills",
+      "gained": 884
+    },
+    {
+      "name": "firecrawl",
+      "gained": 782
+    },
+    {
+      "name": "llm.asm",
       "gained": 627
     },
     {
-      "name": "ECC",
-      "gained": 585
-    },
-    {
       "name": "VoiceStudio",
-      "gained": 471
+      "gained": 601
     }
   ],
   "ticker": [],
