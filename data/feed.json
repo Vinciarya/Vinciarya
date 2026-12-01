@@ -1,63 +1,63 @@
 {
-  "generated": "2026-11-30",
-  "edition": 424,
+  "generated": "2026-12-01",
+  "edition": 425,
   "lead": {
-    "headline": "VICTORY-NVIDIA SURGES TO #1 ON GITHUB",
-    "deck": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x144",
-    "body": "trustno1-coder/VIctory-NVIDIA is today's fastest-growing repository on GitHub, gaining 2,416 stars in the last day to reach 10,110 total. VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-    "source": "trustno1-coder/VIctory-NVIDIA",
-    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    "headline": "ORCA SURGES TO #1 ON GITHUB",
+    "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,769 stars in the last day to reach 149,166 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "source": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "Google account banned due to Gemini usage?",
-        "meta": "582 pts",
-        "desc": "twitter.com \u00b7 369 comments",
-        "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "meta": "777 pts",
+        "desc": "cirg.org \u00b7 422 comments",
+        "url": "https://cirg.org/statements/1/"
       },
       {
         "kind": "hn",
-        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-        "meta": "464 pts",
-        "desc": "twitter.com \u00b7 403 comments",
-        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+        "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+        "meta": "575 pts",
+        "desc": "crowdgpt.net \u00b7 230 comments",
+        "url": "https://www.crowdgpt.net/"
       },
       {
         "kind": "hn",
-        "title": "Claude and I found a dwarf planet candidate",
-        "meta": "388 pts",
-        "desc": "joshuawolk.com \u00b7 151 comments",
-        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+        "title": "Hetzner Inference API",
+        "meta": "484 pts",
+        "desc": "hetzner.com \u00b7 160 comments",
+        "url": "https://www.hetzner.com/ai/inference-api/"
       }
     ],
     "trending": [
       {
         "kind": "trending",
-        "title": "stablyai/orca",
-        "meta": "+2,152\u2605",
-        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "url": "https://github.com/stablyai/orca"
-      },
-      {
-        "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,413\u2605",
+        "meta": "+1,818\u2605",
         "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
         "title": "obra/superpowers",
-        "meta": "+892\u2605",
+        "meta": "+1,286\u2605",
         "desc": "An agentic skills framework & software development methodology that works.",
         "url": "https://github.com/obra/superpowers"
       },
       {
         "kind": "trending",
+        "title": "affaan-m/ECC",
+        "meta": "+1,114\u2605",
+        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "url": "https://github.com/affaan-m/ECC"
+      },
+      {
+        "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+884\u2605",
+        "meta": "+1,062\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       }
@@ -65,104 +65,113 @@
     "hn": [
       {
         "kind": "hn",
-        "title": "Why I can't sell you a \u20ac1 email inbox",
-        "meta": "863 pts",
-        "desc": "jannis.io \u00b7 393 comments",
-        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+        "title": "Advent of Code 2026",
+        "meta": "662 pts",
+        "desc": "adventofcode.com \u00b7 292 comments",
+        "url": "https://adventofcode.com/2026"
       },
       {
         "kind": "hn",
-        "title": "Banned from Google?",
-        "meta": "617 pts",
-        "desc": "bannedfromgoogle.com \u00b7 310 comments",
-        "url": "https://bannedfromgoogle.com/"
+        "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+        "meta": "645 pts",
+        "desc": "mediaplaynews.com \u00b7 493 comments",
+        "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/"
       },
       {
         "kind": "hn",
-        "title": "If you want failover to work well, use it often",
-        "meta": "428 pts",
-        "desc": "bencane.com \u00b7 114 comments",
-        "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+        "title": "Philip Emanuel Weidmann has died",
+        "meta": "565 pts",
+        "desc": "reddit.com \u00b7 245 comments",
+        "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
       },
       {
         "kind": "hn",
-        "title": "Your family should have a shared two-factor authentication code",
-        "meta": "380 pts",
-        "desc": "shkspr.mobi \u00b7 133 comments",
-        "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
+        "title": "Bob's Company",
+        "meta": "450 pts",
+        "desc": "lucumr.pocoo.org \u00b7 252 comments",
+        "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
       }
     ],
     "launches": [
       {
         "kind": "rising",
-        "title": "nexu-io/opengame",
-        "meta": "3.9k\u2605",
-        "desc": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-        "url": "https://github.com/nexu-io/opengame"
+        "title": "trustno1-coder/VIctory-NVIDIA",
+        "meta": "11.4k\u2605",
+        "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
       },
       {
         "kind": "rising",
         "title": "alesha-pro/llm.asm",
-        "meta": "3.9k\u2605",
+        "meta": "4.5k\u2605",
         "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
         "url": "https://github.com/alesha-pro/llm.asm"
       },
       {
         "kind": "rising",
-        "title": "Reukix/Reloc",
-        "meta": "3.8k\u2605",
-        "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-        "url": "https://github.com/Reukix/Reloc"
+        "title": "nexu-io/opengame",
+        "meta": "4.5k\u2605",
+        "desc": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+        "url": "https://github.com/nexu-io/opengame"
       },
       {
         "kind": "rising",
-        "title": "fxceless/victory-fork",
-        "meta": "3.4k\u2605",
-        "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-        "url": "https://github.com/fxceless/victory-fork"
+        "title": "Reukix/Reloc",
+        "meta": "4.5k\u2605",
+        "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "url": "https://github.com/Reukix/Reloc"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 4 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 25h",
+    "ai": "3 of 6 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 32h",
     "hn": "Top 4 of 20 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
-      "name": "VIctory-NVIDIA",
-      "gained": 2416
-    },
-    {
       "name": "orca",
-      "gained": 2152
+      "gained": 2769
     },
     {
       "name": "rea",
-      "gained": 1413
+      "gained": 1818
+    },
+    {
+      "name": "VIctory-NVIDIA",
+      "gained": 1316
     },
     {
       "name": "superpowers",
-      "gained": 892
+      "gained": 1286
+    },
+    {
+      "name": "ECC",
+      "gained": 1114
     },
     {
       "name": "skills",
-      "gained": 884
+      "gained": 1062
     },
     {
       "name": "firecrawl",
-      "gained": 782
+      "gained": 1013
     },
     {
-      "name": "llm.asm",
-      "gained": 627
-    },
-    {
-      "name": "VoiceStudio",
-      "gained": 601
+      "name": "impeccable",
+      "gained": 959
     }
   ],
   "ticker": [],
-  "infra": []
+  "infra": [
+    {
+      "name": "OpenAI",
+      "title": "Elevated errors in ChatGPT",
+      "impact": "major",
+      "minutes": 51,
+      "ongoing": false,
+      "url": ""
+    }
+  ]
 }
