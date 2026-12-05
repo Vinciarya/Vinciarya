@@ -1,177 +1,168 @@
 {
-  "generated": "2026-12-04",
-  "edition": 428,
+  "generated": "2026-12-05",
+  "edition": 429,
   "lead": {
-    "headline": "ORCA SURGES TO #1 ON GITHUB",
-    "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,937 stars in the last day to reach 154,519 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "source": "stablyai/orca",
-    "url": "https://github.com/stablyai/orca"
+    "headline": "FORMA SURGES TO #1 ON GITHUB",
+    "deck": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling eng",
+    "body": "wrong-nebula/forma is today's fastest-growing repository on GitHub, gaining 2,999 stars in the last day to reach 8,401 total. A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+    "source": "wrong-nebula/forma",
+    "url": "https://github.com/wrong-nebula/forma"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "Prelude 9B open European model",
-        "meta": "826 pts",
-        "desc": "openeurollm.eu \u00b7 206 comments",
-        "url": "https://openeurollm.eu/blog/prelude-announcement"
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "meta": "895 pts",
+        "desc": "an.dywa.ng \u00b7 614 comments",
+        "url": "https://an.dywa.ng/ecc.html"
       },
       {
         "kind": "hn",
-        "title": "How far behind are open-weight models?",
-        "meta": "544 pts",
-        "desc": "sebastianraschka.com \u00b7 446 comments",
-        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "meta": "602 pts",
+        "desc": "reddit.com \u00b7 335 comments",
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
       },
       {
         "kind": "hn",
-        "title": "A fictional, and simplified, account of an AI-enabled attack",
-        "meta": "534 pts",
-        "desc": "ai-killchain.airwars.org \u00b7 413 comments",
-        "url": "https://ai-killchain.airwars.org"
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "meta": "593 pts",
+        "desc": "echo.ls \u00b7 278 comments",
+        "url": "https://echo.ls/dots-cwc/"
       }
     ],
     "trending": [
       {
         "kind": "trending",
-        "title": "morluto/rea",
-        "meta": "+1,345\u2605",
-        "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-        "url": "https://github.com/morluto/rea"
-      },
-      {
-        "kind": "trending",
-        "title": "firecrawl/firecrawl",
-        "meta": "+946\u2605",
-        "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "url": "https://github.com/firecrawl/firecrawl"
+        "title": "stablyai/orca",
+        "meta": "+2,721\u2605",
+        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "url": "https://github.com/stablyai/orca"
       },
       {
         "kind": "trending",
         "title": "VoltAgent/awesome-design-md",
-        "meta": "+920\u2605",
+        "meta": "+1,694\u2605",
         "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "url": "https://github.com/VoltAgent/awesome-design-md"
       },
       {
         "kind": "trending",
-        "title": "obra/superpowers",
-        "meta": "+902\u2605",
-        "desc": "An agentic skills framework & software development methodology that works.",
-        "url": "https://github.com/obra/superpowers"
+        "title": "morluto/rea",
+        "meta": "+1,303\u2605",
+        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+        "url": "https://github.com/morluto/rea"
+      },
+      {
+        "kind": "trending",
+        "title": "mattpocock/skills",
+        "meta": "+1,267\u2605",
+        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+        "url": "https://github.com/mattpocock/skills"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
-        "meta": "1246 pts",
-        "desc": "science.org \u00b7 781 comments",
-        "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it"
+        "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+        "meta": "686 pts",
+        "desc": "melurna.com \u00b7 276 comments",
+        "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
       },
       {
         "kind": "hn",
-        "title": "Cloudflare will be fully post-quantum in 2027",
-        "meta": "769 pts",
-        "desc": "blog.cloudflare.com \u00b7 410 comments",
-        "url": "https://blog.cloudflare.com/project-quantum-leap/"
+        "title": "Richest 0.01% of Americans now hold more than in 1929",
+        "meta": "571 pts",
+        "desc": "bsky.app \u00b7 431 comments",
+        "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j"
       },
       {
         "kind": "hn",
-        "title": "Rex is now available to everyone",
-        "meta": "683 pts",
-        "desc": "superlogical.com \u00b7 240 comments",
-        "url": "https://www.superlogical.com/updates/rex-available-to-everyone"
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "meta": "518 pts",
+        "desc": "cleanyour.tv \u00b7 177 comments",
+        "url": "https://cleanyour.tv"
       },
       {
         "kind": "hn",
-        "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-        "meta": "504 pts",
-        "desc": "grilled.media \u00b7 171 comments",
-        "url": "https://www.grilled.media/feed-a-bee/"
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "meta": "485 pts",
+        "desc": "blesswrong.com \u00b7 355 comments",
+        "url": "https://blesswrong.com"
       }
     ],
     "launches": [
       {
         "kind": "hn",
-        "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-        "meta": "263 pts",
-        "desc": "github.com \u00b7 87 comments",
-        "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
-      },
-      {
-        "kind": "rising",
-        "title": "wrong-nebula/forma",
-        "meta": "5.4k\u2605",
-        "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
-        "url": "https://github.com/wrong-nebula/forma"
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "meta": "296 pts",
+        "desc": "github.com \u00b7 136 comments",
+        "url": "https://github.com/weavon/weavon"
       },
       {
         "kind": "rising",
         "title": "mxhm11cr/WSM",
-        "meta": "2.3k\u2605",
+        "meta": "3.4k\u2605",
         "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
         "url": "https://github.com/mxhm11cr/WSM"
       },
       {
         "kind": "rising",
-        "title": "Nwflower/Reims-Go",
-        "meta": "2.1k\u2605",
-        "desc": "Portable GPU-accelerated macOS VM launcher for Windows. \u5728X86 Windows \u5e73\u53f0\u4e0a\u8fd0\u884c\u5e26\u56fe\u5f62\u52a0\u901f\u7684 macOS \u865a\u62df\u673a",
-        "url": "https://github.com/Nwflower/Reims-Go"
+        "title": "luka0x12/Lyra",
+        "meta": "1.5k\u2605",
+        "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "url": "https://github.com/luka0x12/Lyra"
+      },
+      {
+        "kind": "rising",
+        "title": "paipiange/uncensored-nsfw-ai-zh",
+        "meta": "1.2k\u2605",
+        "desc": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
+        "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 6 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 27h",
+    "ai": "3 of 5 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 31h",
     "hn": "Top 4 of 20 stories, past 24 hours",
     "launches": "1 Show HN \u00b7 3 new repos"
   },
   "market": [
     {
+      "name": "forma",
+      "gained": 2999
+    },
+    {
       "name": "orca",
-      "gained": 2937
-    },
-    {
-      "name": "rea",
-      "gained": 1345
-    },
-    {
-      "name": "firecrawl",
-      "gained": 946
+      "gained": 2721
     },
     {
       "name": "awesome-design-md",
-      "gained": 920
+      "gained": 1694
     },
     {
-      "name": "superpowers",
-      "gained": 902
+      "name": "rea",
+      "gained": 1303
     },
     {
       "name": "skills",
-      "gained": 770
+      "gained": 1267
     },
     {
-      "name": "ECC",
-      "gained": 716
+      "name": "WSM",
+      "gained": 1140
     },
     {
-      "name": "ui-ux-pro-max-skill",
-      "gained": 665
+      "name": "VoiceStudio",
+      "gained": 865
+    },
+    {
+      "name": "TradingAgents",
+      "gained": 747
     }
   ],
   "ticker": [],
-  "infra": [
-    {
-      "name": "GitHub",
-      "title": "Disruption with some GitHub services",
-      "impact": "critical",
-      "minutes": 28,
-      "ongoing": false,
-      "url": "https://stspg.io/44r0zc0cdyxh"
-    }
-  ]
+  "infra": []
 }
