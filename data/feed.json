@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05",
-  "edition": 429,
+  "generated": "2026-12-06",
+  "edition": 430,
   "lead": {
     "headline": "FORMA SURGES TO #1 ON GITHUB",
     "deck": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling eng",
-    "body": "wrong-nebula/forma is today's fastest-growing repository on GitHub, gaining 2,999 stars in the last day to reach 8,401 total. A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+    "body": "wrong-nebula/forma is today's fastest-growing repository on GitHub, gaining 2,100 stars in the last day to reach 10,501 total. A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
     "source": "wrong-nebula/forma",
     "url": "https://github.com/wrong-nebula/forma"
   },
@@ -12,52 +12,52 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "meta": "895 pts",
-        "desc": "an.dywa.ng \u00b7 614 comments",
-        "url": "https://an.dywa.ng/ecc.html"
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "meta": "1101 pts",
+        "desc": "anthropic.com \u00b7 736 comments",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
       },
       {
         "kind": "hn",
-        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-        "meta": "602 pts",
-        "desc": "reddit.com \u00b7 335 comments",
-        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "meta": "418 pts",
+        "desc": "mistral.ai \u00b7 143 comments",
+        "url": "https://mistral.ai/products/vibe/"
       },
       {
         "kind": "hn",
-        "title": "My OpenAI Dot made a discovery without me asking",
-        "meta": "593 pts",
-        "desc": "echo.ls \u00b7 278 comments",
-        "url": "https://echo.ls/dots-cwc/"
+        "title": "Anthropic is not living up to its ideals",
+        "meta": "356 pts",
+        "desc": "lesswrong.com \u00b7 237 comments",
+        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "stablyai/orca",
-        "meta": "+2,721\u2605",
+        "meta": "+1,810\u2605",
         "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "url": "https://github.com/stablyai/orca"
       },
       {
         "kind": "trending",
         "title": "VoltAgent/awesome-design-md",
-        "meta": "+1,694\u2605",
+        "meta": "+1,379\u2605",
         "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "url": "https://github.com/VoltAgent/awesome-design-md"
       },
       {
         "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,303\u2605",
-        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+        "meta": "+889\u2605",
+        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+1,267\u2605",
+        "meta": "+881\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       }
@@ -65,102 +65,102 @@
     "hn": [
       {
         "kind": "hn",
-        "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-        "meta": "686 pts",
-        "desc": "melurna.com \u00b7 276 comments",
-        "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/"
+        "title": "Your Attention Costs $100k",
+        "meta": "1152 pts",
+        "desc": "tornikeo.com \u00b7 474 comments",
+        "url": "https://tornikeo.com/your-attention-costs-100k/"
       },
       {
         "kind": "hn",
-        "title": "Richest 0.01% of Americans now hold more than in 1929",
-        "meta": "571 pts",
-        "desc": "bsky.app \u00b7 431 comments",
-        "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j"
+        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "meta": "603 pts",
+        "desc": "github.com \u00b7 303 comments",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
       },
       {
         "kind": "hn",
-        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-        "meta": "518 pts",
-        "desc": "cleanyour.tv \u00b7 177 comments",
-        "url": "https://cleanyour.tv"
+        "title": "The bitter lesson for agent memory",
+        "meta": "326 pts",
+        "desc": "hatchery.build \u00b7 110 comments",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
       },
       {
         "kind": "hn",
-        "title": "Into which trinitarian heresy hath ye fallen?",
-        "meta": "485 pts",
-        "desc": "blesswrong.com \u00b7 355 comments",
-        "url": "https://blesswrong.com"
+        "title": "Yes, P-256 is probably cooked",
+        "meta": "323 pts",
+        "desc": "int08h.com \u00b7 171 comments",
+        "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
       }
     ],
     "launches": [
       {
-        "kind": "hn",
-        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-        "meta": "296 pts",
-        "desc": "github.com \u00b7 136 comments",
-        "url": "https://github.com/weavon/weavon"
-      },
-      {
         "kind": "rising",
         "title": "mxhm11cr/WSM",
-        "meta": "3.4k\u2605",
+        "meta": "3.9k\u2605",
         "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
         "url": "https://github.com/mxhm11cr/WSM"
       },
       {
         "kind": "rising",
-        "title": "luka0x12/Lyra",
-        "meta": "1.5k\u2605",
-        "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-        "url": "https://github.com/luka0x12/Lyra"
+        "title": "gamingwithhomie/larp",
+        "meta": "3.5k\u2605",
+        "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "url": "https://github.com/gamingwithhomie/larp"
       },
       {
         "kind": "rising",
-        "title": "paipiange/uncensored-nsfw-ai-zh",
-        "meta": "1.2k\u2605",
-        "desc": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
-        "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+        "title": "openai/mcpfs",
+        "meta": "2.1k\u2605",
+        "desc": "MCP Filesystem Tools",
+        "url": "https://github.com/openai/mcpfs"
+      },
+      {
+        "kind": "rising",
+        "title": "luka0x12/Lyra",
+        "meta": "1.7k\u2605",
+        "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "url": "https://github.com/luka0x12/Lyra"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 5 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 31h",
+    "ai": "3 of 6 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 24h",
     "hn": "Top 4 of 20 stories, past 24 hours",
-    "launches": "1 Show HN \u00b7 3 new repos"
+    "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
       "name": "forma",
-      "gained": 2999
+      "gained": 2100
     },
     {
       "name": "orca",
-      "gained": 2721
+      "gained": 1810
     },
     {
       "name": "awesome-design-md",
-      "gained": 1694
+      "gained": 1379
     },
     {
       "name": "rea",
-      "gained": 1303
+      "gained": 889
     },
     {
       "name": "skills",
-      "gained": 1267
+      "gained": 881
     },
     {
-      "name": "WSM",
-      "gained": 1140
+      "name": "ui-ux-pro-max-skill",
+      "gained": 679
     },
     {
       "name": "VoiceStudio",
-      "gained": 865
+      "gained": 556
     },
     {
-      "name": "TradingAgents",
-      "gained": 747
+      "name": "ECC",
+      "gained": 551
     }
   ],
   "ticker": [],
