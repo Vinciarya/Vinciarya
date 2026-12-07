@@ -1,168 +1,177 @@
 {
-  "generated": "2026-12-06",
-  "edition": 430,
+  "generated": "2026-12-07",
+  "edition": 431,
   "lead": {
-    "headline": "FORMA SURGES TO #1 ON GITHUB",
-    "deck": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling eng",
-    "body": "wrong-nebula/forma is today's fastest-growing repository on GitHub, gaining 2,100 stars in the last day to reach 10,501 total. A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
-    "source": "wrong-nebula/forma",
-    "url": "https://github.com/wrong-nebula/forma"
+    "headline": "ORCA SURGES TO #1 ON GITHUB",
+    "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,886 stars in the last day to reach 161,936 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "source": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "meta": "1101 pts",
-        "desc": "anthropic.com \u00b7 736 comments",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        "title": "LLM UI smells and how to avoid them",
+        "meta": "979 pts",
+        "desc": "gist.github.com \u00b7 315 comments",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
       },
       {
         "kind": "hn",
-        "title": "Mistral Vibe: The coding agent for chonky codebases",
-        "meta": "418 pts",
-        "desc": "mistral.ai \u00b7 143 comments",
-        "url": "https://mistral.ai/products/vibe/"
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "meta": "921 pts",
+        "desc": "hy.tencent.ai \u00b7 322 comments",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
       },
       {
         "kind": "hn",
-        "title": "Anthropic is not living up to its ideals",
-        "meta": "356 pts",
-        "desc": "lesswrong.com \u00b7 237 comments",
-        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
+        "title": "Local models are good enough now",
+        "meta": "592 pts",
+        "desc": "potluria.com \u00b7 463 comments",
+        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
       }
     ],
     "trending": [
       {
         "kind": "trending",
-        "title": "stablyai/orca",
-        "meta": "+1,810\u2605",
-        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "url": "https://github.com/stablyai/orca"
-      },
-      {
-        "kind": "trending",
-        "title": "VoltAgent/awesome-design-md",
-        "meta": "+1,379\u2605",
-        "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "url": "https://github.com/VoltAgent/awesome-design-md"
-      },
-      {
-        "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+889\u2605",
+        "meta": "+1,119\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
+        "title": "VoltAgent/awesome-design-md",
+        "meta": "+1,051\u2605",
+        "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "url": "https://github.com/VoltAgent/awesome-design-md"
+      },
+      {
+        "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+881\u2605",
+        "meta": "+828\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
+      },
+      {
+        "kind": "trending",
+        "title": "affaan-m/ECC",
+        "meta": "+630\u2605",
+        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "url": "https://github.com/affaan-m/ECC"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "Your Attention Costs $100k",
-        "meta": "1152 pts",
-        "desc": "tornikeo.com \u00b7 474 comments",
-        "url": "https://tornikeo.com/your-attention-costs-100k/"
+        "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+        "meta": "670 pts",
+        "desc": "newrepublic.com \u00b7 365 comments",
+        "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
       },
       {
         "kind": "hn",
-        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-        "meta": "603 pts",
-        "desc": "github.com \u00b7 303 comments",
-        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+        "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
+        "meta": "547 pts",
+        "desc": "dogatekin.com \u00b7 89 comments",
+        "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
       },
       {
         "kind": "hn",
-        "title": "The bitter lesson for agent memory",
-        "meta": "326 pts",
-        "desc": "hatchery.build \u00b7 110 comments",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+        "meta": "505 pts",
+        "desc": "chetaslua.github.io \u00b7 103 comments",
+        "url": "https://chetaslua.github.io/pelican-ride/"
       },
       {
         "kind": "hn",
-        "title": "Yes, P-256 is probably cooked",
-        "meta": "323 pts",
-        "desc": "int08h.com \u00b7 171 comments",
-        "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+        "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+        "meta": "438 pts",
+        "desc": "twitter.com \u00b7 116 comments",
+        "url": "https://twitter.com/game00dev/status/2129709935953076495"
       }
     ],
     "launches": [
       {
         "kind": "rising",
+        "title": "wrong-nebula/forma",
+        "meta": "12.0k\u2605",
+        "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+        "url": "https://github.com/wrong-nebula/forma"
+      },
+      {
+        "kind": "rising",
+        "title": "larpcity/larp",
+        "meta": "7.4k\u2605",
+        "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "url": "https://github.com/larpcity/larp"
+      },
+      {
+        "kind": "rising",
         "title": "mxhm11cr/WSM",
-        "meta": "3.9k\u2605",
+        "meta": "4.7k\u2605",
         "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
         "url": "https://github.com/mxhm11cr/WSM"
       },
       {
         "kind": "rising",
-        "title": "gamingwithhomie/larp",
-        "meta": "3.5k\u2605",
-        "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-        "url": "https://github.com/gamingwithhomie/larp"
-      },
-      {
-        "kind": "rising",
         "title": "openai/mcpfs",
-        "meta": "2.1k\u2605",
+        "meta": "2.8k\u2605",
         "desc": "MCP Filesystem Tools",
         "url": "https://github.com/openai/mcpfs"
-      },
-      {
-        "kind": "rising",
-        "title": "luka0x12/Lyra",
-        "meta": "1.7k\u2605",
-        "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-        "url": "https://github.com/luka0x12/Lyra"
       }
     ]
   },
   "notes": {
     "ai": "3 of 6 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 24h",
-    "hn": "Top 4 of 20 stories, past 24 hours",
+    "trending": "Stars gained in the last 25h",
+    "hn": "Top 4 of 19 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
-      "name": "forma",
-      "gained": 2100
-    },
-    {
       "name": "orca",
-      "gained": 1810
+      "gained": 2886
     },
     {
-      "name": "awesome-design-md",
-      "gained": 1379
+      "name": "forma",
+      "gained": 1508
     },
     {
       "name": "rea",
-      "gained": 889
+      "gained": 1119
+    },
+    {
+      "name": "awesome-design-md",
+      "gained": 1051
     },
     {
       "name": "skills",
-      "gained": 881
+      "gained": 828
     },
     {
-      "name": "ui-ux-pro-max-skill",
-      "gained": 679
+      "name": "WSM",
+      "gained": 793
     },
     {
-      "name": "VoiceStudio",
-      "gained": 556
+      "name": "mcpfs",
+      "gained": 676
     },
     {
       "name": "ECC",
-      "gained": 551
+      "gained": 630
     }
   ],
   "ticker": [],
-  "infra": []
+  "infra": [
+    {
+      "name": "Anthropic",
+      "title": "Elevated errors for multiple models",
+      "impact": "critical",
+      "minutes": 51,
+      "ongoing": false,
+      "url": "https://stspg.io/cqvbn61lxbwh"
+    }
+  ]
 }
