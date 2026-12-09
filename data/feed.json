@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-08",
-  "edition": 432,
+  "generated": "2026-12-09",
+  "edition": 433,
   "lead": {
     "headline": "ORCA SURGES TO #1 ON GITHUB",
     "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 3,485 stars in the last day to reach 165,421 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 3,221 stars in the last day to reach 168,642 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "source": "stablyai/orca",
     "url": "https://github.com/stablyai/orca"
   },
@@ -12,38 +12,52 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-        "meta": "394 pts",
-        "desc": "news.ycombinator.com \u00b7 360 comments",
-        "url": "https://news.ycombinator.com/item?id=50796504"
+        "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+        "meta": "959 pts",
+        "desc": "lesswrong.com \u00b7 611 comments",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+      },
+      {
+        "kind": "hn",
+        "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+        "meta": "572 pts",
+        "desc": "ibtimes.co.uk \u00b7 307 comments",
+        "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+      },
+      {
+        "kind": "hn",
+        "title": "State of AI, 2026",
+        "meta": "523 pts",
+        "desc": "openrouter.ai \u00b7 174 comments",
+        "url": "https://openrouter.ai/state-of-ai/2026"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,216\u2605",
+        "meta": "+1,182\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
         "title": "affaan-m/ECC",
-        "meta": "+1,066\u2605",
+        "meta": "+917\u2605",
         "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "url": "https://github.com/affaan-m/ECC"
       },
       {
         "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+885\u2605",
+        "meta": "+899\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "kind": "trending",
         "title": "VoltAgent/awesome-design-md",
-        "meta": "+868\u2605",
+        "meta": "+738\u2605",
         "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "url": "https://github.com/VoltAgent/awesome-design-md"
       }
@@ -51,113 +65,104 @@
     "hn": [
       {
         "kind": "hn",
-        "title": "Thank You HN: Six Years of Mathematics",
-        "meta": "1113 pts",
-        "desc": "news.ycombinator.com \u00b7 128 comments",
-        "url": "https://news.ycombinator.com/item?id=50798828"
+        "title": "Nano Banana 3",
+        "meta": "1167 pts",
+        "desc": "blog.google \u00b7 537 comments",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
       },
       {
         "kind": "hn",
-        "title": "Ask HN: Is learning a waste of time?",
-        "meta": "792 pts",
-        "desc": "news.ycombinator.com \u00b7 685 comments",
-        "url": "https://news.ycombinator.com/item?id=50797973"
+        "title": "Ask HN: I'm burned out",
+        "meta": "986 pts",
+        "desc": "news.ycombinator.com \u00b7 538 comments",
+        "url": "https://news.ycombinator.com/item?id=50808749"
       },
       {
         "kind": "hn",
-        "title": "Materia-UI: A Final Fantasy VII UI component library",
-        "meta": "749 pts",
-        "desc": "materia-ui.com \u00b7 157 comments",
-        "url": "https://www.materia-ui.com/"
+        "title": "The EU is sneaking Chat Control through the backdoor",
+        "meta": "984 pts",
+        "desc": "thomasfazi.com \u00b7 428 comments",
+        "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
       },
       {
         "kind": "hn",
-        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-        "meta": "659 pts",
-        "desc": "openwall.com \u00b7 152 comments",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+        "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+        "meta": "524 pts",
+        "desc": "github.com \u00b7 148 comments",
+        "url": "https://github.com/google/anneal"
       }
     ],
     "launches": [
       {
-        "kind": "hn",
-        "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-        "meta": "401 pts",
-        "desc": "defyallchallenges.com \u00b7 87 comments",
-        "url": "https://defyallchallenges.com/"
-      },
-      {
-        "kind": "rising",
-        "title": "wrong-nebula/sculta",
-        "meta": "13.5k\u2605",
-        "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
-        "url": "https://github.com/wrong-nebula/sculta"
-      },
-      {
         "kind": "rising",
         "title": "larpcity/larp",
-        "meta": "10.7k\u2605",
+        "meta": "13.4k\u2605",
         "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
         "url": "https://github.com/larpcity/larp"
       },
       {
         "kind": "rising",
-        "title": "mxhm11cr/WSM",
-        "meta": "5.5k\u2605",
-        "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-        "url": "https://github.com/mxhm11cr/WSM"
+        "title": "HKUDS/Game-Anything",
+        "meta": "4.1k\u2605",
+        "desc": "Game-Anything: Play Games. Learn Anything",
+        "url": "https://github.com/HKUDS/Game-Anything"
+      },
+      {
+        "kind": "rising",
+        "title": "RitOnchain/awesome-claude-trading",
+        "meta": "2.7k\u2605",
+        "desc": "Curated list of awesome Claude trading resources.",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading"
+      },
+      {
+        "kind": "rising",
+        "title": "MiniMax-AI/MFlashKV",
+        "meta": "2.6k\u2605",
+        "desc": "",
+        "url": "https://github.com/MiniMax-AI/MFlashKV"
       }
     ]
   },
   "notes": {
-    "ai": "1 of 1 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 26h",
+    "ai": "3 of 5 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 25h",
     "hn": "Top 4 of 20 stories, past 24 hours",
-    "launches": "1 Show HN \u00b7 3 new repos"
+    "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
       "name": "orca",
-      "gained": 3485
+      "gained": 3221
     },
     {
       "name": "larp",
-      "gained": 3299
+      "gained": 2643
     },
     {
       "name": "rea",
-      "gained": 1216
+      "gained": 1182
     },
     {
       "name": "ECC",
-      "gained": 1066
+      "gained": 917
+    },
+    {
+      "name": "Game-Anything",
+      "gained": 903
     },
     {
       "name": "skills",
-      "gained": 885
+      "gained": 899
     },
     {
       "name": "awesome-design-md",
-      "gained": 868
+      "gained": 738
     },
     {
       "name": "ui-ux-pro-max-skill",
-      "gained": 831
-    },
-    {
-      "name": "Agent-Reach",
-      "gained": 821
+      "gained": 545
     }
   ],
   "ticker": [],
-  "infra": [
-    {
-      "name": "GitHub",
-      "title": "Disruption with GitHub Actions",
-      "impact": "critical",
-      "minutes": 40,
-      "ongoing": false,
-      "url": "https://stspg.io/cnznxb68y8n8"
-    }
-  ]
+  "infra": []
 }
