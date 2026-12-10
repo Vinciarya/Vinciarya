@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-09",
-  "edition": 433,
+  "generated": "2026-12-10",
+  "edition": 434,
   "lead": {
     "headline": "ORCA SURGES TO #1 ON GITHUB",
     "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 3,221 stars in the last day to reach 168,642 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 3,485 stars in the last day to reach 172,127 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "source": "stablyai/orca",
     "url": "https://github.com/stablyai/orca"
   },
@@ -12,52 +12,52 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-        "meta": "959 pts",
-        "desc": "lesswrong.com \u00b7 611 comments",
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "meta": "442 pts",
+        "desc": "aisi.gov.uk \u00b7 148 comments",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
       },
       {
         "kind": "hn",
-        "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-        "meta": "572 pts",
-        "desc": "ibtimes.co.uk \u00b7 307 comments",
-        "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+        "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+        "meta": "395 pts",
+        "desc": "sarajacobs.house.gov \u00b7 305 comments",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
       },
       {
         "kind": "hn",
-        "title": "State of AI, 2026",
-        "meta": "523 pts",
-        "desc": "openrouter.ai \u00b7 174 comments",
-        "url": "https://openrouter.ai/state-of-ai/2026"
+        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+        "meta": "299 pts",
+        "desc": "github.com \u00b7 185 comments",
+        "url": "https://github.com/facebookresearch/universal-brain"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,182\u2605",
+        "meta": "+1,124\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
-        "title": "affaan-m/ECC",
-        "meta": "+917\u2605",
-        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "url": "https://github.com/affaan-m/ECC"
-      },
-      {
-        "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+899\u2605",
+        "meta": "+807\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "kind": "trending",
+        "title": "affaan-m/ECC",
+        "meta": "+779\u2605",
+        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "url": "https://github.com/affaan-m/ECC"
+      },
+      {
+        "kind": "trending",
         "title": "VoltAgent/awesome-design-md",
-        "meta": "+738\u2605",
+        "meta": "+623\u2605",
         "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "url": "https://github.com/VoltAgent/awesome-design-md"
       }
@@ -65,102 +65,102 @@
     "hn": [
       {
         "kind": "hn",
-        "title": "Nano Banana 3",
-        "meta": "1167 pts",
-        "desc": "blog.google \u00b7 537 comments",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+        "meta": "1809 pts",
+        "desc": "hyperknot.com \u00b7 388 comments",
+        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
       },
       {
         "kind": "hn",
-        "title": "Ask HN: I'm burned out",
-        "meta": "986 pts",
-        "desc": "news.ycombinator.com \u00b7 538 comments",
-        "url": "https://news.ycombinator.com/item?id=50808749"
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "meta": "1240 pts",
+        "desc": "soghoian.net \u00b7 499 comments",
+        "url": "https://soghoian.net/blog/internet-needs-new-locks/"
       },
       {
         "kind": "hn",
-        "title": "The EU is sneaking Chat Control through the backdoor",
-        "meta": "984 pts",
-        "desc": "thomasfazi.com \u00b7 428 comments",
-        "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance"
+        "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+        "meta": "1093 pts",
+        "desc": "twitter.com \u00b7 598 comments",
+        "url": "https://twitter.com/i/trending/2130681329087906197"
       },
       {
         "kind": "hn",
-        "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-        "meta": "524 pts",
-        "desc": "github.com \u00b7 148 comments",
-        "url": "https://github.com/google/anneal"
+        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+        "meta": "698 pts",
+        "desc": "blog.cloudflare.com \u00b7 429 comments",
+        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
       }
     ],
     "launches": [
       {
         "kind": "rising",
         "title": "larpcity/larp",
-        "meta": "13.4k\u2605",
+        "meta": "15.4k\u2605",
         "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
         "url": "https://github.com/larpcity/larp"
       },
       {
         "kind": "rising",
         "title": "HKUDS/Game-Anything",
-        "meta": "4.1k\u2605",
+        "meta": "5.7k\u2605",
         "desc": "Game-Anything: Play Games. Learn Anything",
         "url": "https://github.com/HKUDS/Game-Anything"
       },
       {
         "kind": "rising",
         "title": "RitOnchain/awesome-claude-trading",
-        "meta": "2.7k\u2605",
+        "meta": "4.2k\u2605",
         "desc": "Curated list of awesome Claude trading resources.",
         "url": "https://github.com/RitOnchain/awesome-claude-trading"
       },
       {
         "kind": "rising",
-        "title": "MiniMax-AI/MFlashKV",
-        "meta": "2.6k\u2605",
-        "desc": "",
-        "url": "https://github.com/MiniMax-AI/MFlashKV"
+        "title": "tiann/iDroid",
+        "meta": "4.1k\u2605",
+        "desc": "Open an app. You're in iOS.",
+        "url": "https://github.com/tiann/iDroid"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 5 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 25h",
+    "ai": "3 of 4 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 26h",
     "hn": "Top 4 of 20 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
       "name": "orca",
-      "gained": 3221
+      "gained": 3485
     },
     {
       "name": "larp",
-      "gained": 2643
-    },
-    {
-      "name": "rea",
-      "gained": 1182
-    },
-    {
-      "name": "ECC",
-      "gained": 917
+      "gained": 2003
     },
     {
       "name": "Game-Anything",
-      "gained": 903
+      "gained": 1528
+    },
+    {
+      "name": "awesome-claude-trading",
+      "gained": 1472
+    },
+    {
+      "name": "rea",
+      "gained": 1124
     },
     {
       "name": "skills",
-      "gained": 899
+      "gained": 807
+    },
+    {
+      "name": "ECC",
+      "gained": 779
     },
     {
       "name": "awesome-design-md",
-      "gained": 738
-    },
-    {
-      "name": "ui-ux-pro-max-skill",
-      "gained": 545
+      "gained": 623
     }
   ],
   "ticker": [],
