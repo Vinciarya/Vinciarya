@@ -1,168 +1,177 @@
 {
-  "generated": "2026-12-10",
-  "edition": 434,
+  "generated": "2026-12-11",
+  "edition": 435,
   "lead": {
-    "headline": "ORCA SURGES TO #1 ON GITHUB",
-    "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 3,485 stars in the last day to reach 172,127 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "source": "stablyai/orca",
-    "url": "https://github.com/stablyai/orca"
+    "headline": "IDROID SURGES TO #1 ON GITHUB",
+    "deck": "Open an app. You're in iOS.",
+    "body": "tiann/iDroid is today's fastest-growing repository on GitHub, gaining 3,423 stars in the last day to reach 7,527 total. Open an app. You're in iOS.",
+    "source": "tiann/iDroid",
+    "url": "https://github.com/tiann/iDroid"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-        "meta": "442 pts",
-        "desc": "aisi.gov.uk \u00b7 148 comments",
-        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+        "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+        "meta": "1392 pts",
+        "desc": "impidev.substack.com \u00b7 637 comments",
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
       },
       {
         "kind": "hn",
-        "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-        "meta": "395 pts",
-        "desc": "sarajacobs.house.gov \u00b7 305 comments",
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+        "title": "Is your son an open source AI hacker?",
+        "meta": "939 pts",
+        "desc": "trustmebrocertificateauthority.com \u00b7 162 comments",
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
       },
       {
         "kind": "hn",
-        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-        "meta": "299 pts",
-        "desc": "github.com \u00b7 185 comments",
-        "url": "https://github.com/facebookresearch/universal-brain"
+        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+        "meta": "875 pts",
+        "desc": "twitter.com \u00b7 448 comments",
+        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
       }
     ],
     "trending": [
       {
         "kind": "trending",
+        "title": "stablyai/orca",
+        "meta": "+3,284\u2605",
+        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,124\u2605",
+        "meta": "+1,016\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
+        "title": "DietrichGebert/ponytail",
+        "meta": "+766\u2605",
+        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "url": "https://github.com/DietrichGebert/ponytail"
+      },
+      {
+        "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+807\u2605",
+        "meta": "+707\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
-      },
-      {
-        "kind": "trending",
-        "title": "affaan-m/ECC",
-        "meta": "+779\u2605",
-        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "url": "https://github.com/affaan-m/ECC"
-      },
-      {
-        "kind": "trending",
-        "title": "VoltAgent/awesome-design-md",
-        "meta": "+623\u2605",
-        "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-        "url": "https://github.com/VoltAgent/awesome-design-md"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "GitHub Sponsors took a $1k fee on a $1k donation",
-        "meta": "1809 pts",
-        "desc": "hyperknot.com \u00b7 388 comments",
-        "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+        "title": "Evangelion UI",
+        "meta": "990 pts",
+        "desc": "ff.bio \u00b7 175 comments",
+        "url": "https://www.ff.bio/ui/evangelion"
       },
       {
         "kind": "hn",
-        "title": "The internet needs new locks. Don't let NSA pick them",
-        "meta": "1240 pts",
-        "desc": "soghoian.net \u00b7 499 comments",
-        "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+        "title": "Attention really is all you need",
+        "meta": "757 pts",
+        "desc": "nickalexander.org \u00b7 253 comments",
+        "url": "https://nickalexander.org/attention-really-is-all-you-need.html"
       },
       {
         "kind": "hn",
-        "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-        "meta": "1093 pts",
-        "desc": "twitter.com \u00b7 598 comments",
-        "url": "https://twitter.com/i/trending/2130681329087906197"
+        "title": "GitLab pushes a prompt injection to every instance",
+        "meta": "746 pts",
+        "desc": "blog.dera.page \u00b7 391 comments",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
       },
       {
         "kind": "hn",
-        "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-        "meta": "698 pts",
-        "desc": "blog.cloudflare.com \u00b7 429 comments",
-        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+        "title": "Worst Car Rental Ever",
+        "meta": "689 pts",
+        "desc": "blog.rongarret.info \u00b7 412 comments",
+        "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html"
       }
     ],
     "launches": [
       {
         "kind": "rising",
         "title": "larpcity/larp",
-        "meta": "15.4k\u2605",
-        "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "meta": "16.0k\u2605",
+        "desc": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
         "url": "https://github.com/larpcity/larp"
       },
       {
         "kind": "rising",
         "title": "HKUDS/Game-Anything",
-        "meta": "5.7k\u2605",
+        "meta": "6.2k\u2605",
         "desc": "Game-Anything: Play Games. Learn Anything",
         "url": "https://github.com/HKUDS/Game-Anything"
       },
       {
         "kind": "rising",
-        "title": "RitOnchain/awesome-claude-trading",
-        "meta": "4.2k\u2605",
-        "desc": "Curated list of awesome Claude trading resources.",
-        "url": "https://github.com/RitOnchain/awesome-claude-trading"
+        "title": "51bodila/all-uncensored-ai",
+        "meta": "4.4k\u2605",
+        "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "url": "https://github.com/51bodila/all-uncensored-ai"
       },
       {
         "kind": "rising",
-        "title": "tiann/iDroid",
-        "meta": "4.1k\u2605",
-        "desc": "Open an app. You're in iOS.",
-        "url": "https://github.com/tiann/iDroid"
+        "title": "RitOnchain/awesome-claude-trading",
+        "meta": "4.3k\u2605",
+        "desc": "Curated list of awesome Claude trading resources.",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 4 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 26h",
+    "ai": "3 of 7 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 25h",
     "hn": "Top 4 of 20 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
+      "name": "iDroid",
+      "gained": 3423
+    },
+    {
       "name": "orca",
-      "gained": 3485
-    },
-    {
-      "name": "larp",
-      "gained": 2003
-    },
-    {
-      "name": "Game-Anything",
-      "gained": 1528
-    },
-    {
-      "name": "awesome-claude-trading",
-      "gained": 1472
+      "gained": 3284
     },
     {
       "name": "rea",
-      "gained": 1124
+      "gained": 1016
+    },
+    {
+      "name": "ponytail",
+      "gained": 766
     },
     {
       "name": "skills",
-      "gained": 807
+      "gained": 707
+    },
+    {
+      "name": "larp",
+      "gained": 622
+    },
+    {
+      "name": "hermes-agent",
+      "gained": 606
     },
     {
       "name": "ECC",
-      "gained": 779
-    },
-    {
-      "name": "awesome-design-md",
-      "gained": 623
+      "gained": 530
     }
   ],
   "ticker": [],
-  "infra": []
+  "infra": [
+    {
+      "name": "Anthropic",
+      "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+      "impact": "major",
+      "minutes": 27,
+      "ongoing": false,
+      "url": "https://stspg.io/pdz23zjf7lbg"
+    }
+  ]
 }
