@@ -1,166 +1,152 @@
 {
-  "generated": "2026-12-12",
-  "edition": 436,
+  "generated": "2026-12-13",
+  "edition": 437,
   "lead": {
-    "headline": "IDROID SURGES TO #1 ON GITHUB",
-    "deck": "Open an app. You're in iOS.",
-    "body": "tiann/iDroid is today's fastest-growing repository on GitHub, gaining 2,139 stars in the last day to reach 9,666 total. Open an app. You're in iOS.",
-    "source": "tiann/iDroid",
-    "url": "https://github.com/tiann/iDroid"
+    "headline": "ORCA SURGES TO #1 ON GITHUB",
+    "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 1,807 stars in the last day to reach 179,111 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "source": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "GPT-6.3 Astra",
-        "meta": "1623 pts",
-        "desc": "openai.com \u00b7 897 comments",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-      },
-      {
-        "kind": "hn",
-        "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-        "meta": "483 pts",
-        "desc": "twitter.com \u00b7 334 comments",
-        "url": "https://twitter.com/jcenters/status/2131159012800626885"
-      },
-      {
-        "kind": "hn",
-        "title": "Search smuggling: AI rigs its research to prove its point",
-        "meta": "469 pts",
-        "desc": "danshapiro.com \u00b7 135 comments",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "meta": "194 pts",
+        "desc": "wsj.com \u00b7 160 comments",
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
       }
     ],
     "trending": [
       {
         "kind": "trending",
-        "title": "stablyai/orca",
-        "meta": "+1,893\u2605",
-        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "url": "https://github.com/stablyai/orca"
-      },
-      {
-        "kind": "trending",
         "title": "DietrichGebert/ponytail",
-        "meta": "+1,091\u2605",
+        "meta": "+1,239\u2605",
         "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "url": "https://github.com/DietrichGebert/ponytail"
       },
       {
         "kind": "trending",
+        "title": "morluto/rea",
+        "meta": "+872\u2605",
+        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "url": "https://github.com/morluto/rea"
+      },
+      {
+        "kind": "trending",
         "title": "tt-a1i/archify",
-        "meta": "+746\u2605",
+        "meta": "+819\u2605",
         "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
         "url": "https://github.com/tt-a1i/archify"
       },
       {
         "kind": "trending",
-        "title": "morluto/rea",
-        "meta": "+729\u2605",
-        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "url": "https://github.com/morluto/rea"
+        "title": "mattpocock/skills",
+        "meta": "+642\u2605",
+        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+        "url": "https://github.com/mattpocock/skills"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-        "meta": "608 pts",
-        "desc": "blog.projectnightcrawler.dev \u00b7 381 comments",
-        "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
+        "title": "I found re-used images in Alzheimer's papers",
+        "meta": "612 pts",
+        "desc": "science.caseyhandmer.com \u00b7 275 comments",
+        "url": "https://science.caseyhandmer.com/alzheimers/"
       },
       {
         "kind": "hn",
-        "title": "Portable Markdown \u2013 A PDF Alternative",
-        "meta": "505 pts",
-        "desc": "portablemarkdown.com \u00b7 231 comments",
-        "url": "https://portablemarkdown.com"
+        "title": "The abc conjecture [pdf]",
+        "meta": "587 pts",
+        "desc": "github.com \u00b7 547 comments",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
       },
       {
         "kind": "hn",
-        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-        "meta": "466 pts",
-        "desc": "artificialanalysis.ai \u00b7 214 comments",
-        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        "title": "The extended Riemann hypothesis",
+        "meta": "427 pts",
+        "desc": "math.mit.edu \u00b7 231 comments",
+        "url": "https://math.mit.edu/~drew/erh/"
       },
       {
         "kind": "hn",
-        "title": "How Diplomats See the World",
-        "meta": "450 pts",
-        "desc": "asteriskmag.com \u00b7 107 comments",
-        "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+        "title": "Cat Petting Simulator",
+        "meta": "388 pts",
+        "desc": "pet-the-cat.pages.dev \u00b7 127 comments",
+        "url": "https://pet-the-cat.pages.dev/"
       }
     ],
     "launches": [
       {
         "kind": "rising",
-        "title": "HKUDS/Game-Anything",
-        "meta": "6.4k\u2605",
-        "desc": "Game-Anything: Play Games. Learn Anything",
-        "url": "https://github.com/HKUDS/Game-Anything"
+        "title": "tiann/iDroid",
+        "meta": "11.1k\u2605",
+        "desc": "Open an app. You're in iOS.",
+        "url": "https://github.com/tiann/iDroid"
       },
       {
         "kind": "rising",
         "title": "51bodila/all-uncensored-ai",
-        "meta": "5.6k\u2605",
+        "meta": "6.1k\u2605",
         "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
         "url": "https://github.com/51bodila/all-uncensored-ai"
       },
       {
         "kind": "rising",
-        "title": "skuza-oss/vodka",
-        "meta": "5.0k\u2605",
-        "desc": "VODKA \u2014 high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-        "url": "https://github.com/skuza-oss/vodka"
+        "title": "RitOnchain/awesome-claude-trading",
+        "meta": "4.5k\u2605",
+        "desc": "Curated list of awesome Claude trading resources.",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading"
       },
       {
         "kind": "rising",
-        "title": "RitOnchain/awesome-claude-trading",
-        "meta": "4.4k\u2605",
-        "desc": "Curated list of awesome Claude trading resources.",
-        "url": "https://github.com/RitOnchain/awesome-claude-trading"
+        "title": "51bodila/quant-trading-math",
+        "meta": "3.7k\u2605",
+        "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "url": "https://github.com/51bodila/quant-trading-math"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 5 AI stories, past 24 hours",
+    "ai": "1 of 1 AI stories, past 24 hours",
     "trending": "Stars gained in the last 23h",
-    "hn": "Top 4 of 20 stories, past 24 hours",
+    "hn": "Top 4 of 16 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
-      "name": "iDroid",
-      "gained": 2139
-    },
-    {
       "name": "orca",
-      "gained": 1893
+      "gained": 1807
     },
     {
-      "name": "all-uncensored-ai",
-      "gained": 1163
+      "name": "iDroid",
+      "gained": 1466
     },
     {
       "name": "ponytail",
-      "gained": 1091
-    },
-    {
-      "name": "archify",
-      "gained": 746
+      "gained": 1239
     },
     {
       "name": "rea",
-      "gained": 729
+      "gained": 872
+    },
+    {
+      "name": "archify",
+      "gained": 819
     },
     {
       "name": "skills",
-      "gained": 561
+      "gained": 642
     },
     {
       "name": "ECC",
-      "gained": 433
+      "gained": 547
+    },
+    {
+      "name": "all-uncensored-ai",
+      "gained": 528
     }
   ],
   "ticker": [],
