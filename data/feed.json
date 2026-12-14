@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-13",
-  "edition": 437,
+  "generated": "2026-12-14",
+  "edition": 438,
   "lead": {
     "headline": "ORCA SURGES TO #1 ON GITHUB",
     "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 1,807 stars in the last day to reach 179,111 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 3,306 stars in the last day to reach 182,417 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "source": "stablyai/orca",
     "url": "https://github.com/stablyai/orca"
   },
@@ -12,38 +12,52 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "meta": "194 pts",
-        "desc": "wsj.com \u00b7 160 comments",
-        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+        "title": "Young viewers are losing interest in AI-made content",
+        "meta": "556 pts",
+        "desc": "kidscreen.com \u00b7 721 comments",
+        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+      },
+      {
+        "kind": "hn",
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "meta": "430 pts",
+        "desc": "sid.ai \u00b7 283 comments",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+      },
+      {
+        "kind": "hn",
+        "title": "Ask HN: How do you deal with AI anxiety?",
+        "meta": "189 pts",
+        "desc": "news.ycombinator.com \u00b7 240 comments",
+        "url": "https://news.ycombinator.com/item?id=50890747"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "DietrichGebert/ponytail",
-        "meta": "+1,239\u2605",
+        "meta": "+1,553\u2605",
         "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "url": "https://github.com/DietrichGebert/ponytail"
       },
       {
         "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+872\u2605",
+        "meta": "+1,155\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
-        "title": "tt-a1i/archify",
-        "meta": "+819\u2605",
-        "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-        "url": "https://github.com/tt-a1i/archify"
+        "title": "debpalash/VoiceStudio",
+        "meta": "+928\u2605",
+        "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "url": "https://github.com/debpalash/VoiceStudio"
       },
       {
         "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+642\u2605",
+        "meta": "+880\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       }
@@ -51,102 +65,102 @@
     "hn": [
       {
         "kind": "hn",
-        "title": "I found re-used images in Alzheimer's papers",
-        "meta": "612 pts",
-        "desc": "science.caseyhandmer.com \u00b7 275 comments",
-        "url": "https://science.caseyhandmer.com/alzheimers/"
+        "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+        "meta": "1214 pts",
+        "desc": "tadhglewis.dev \u00b7 178 comments",
+        "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
       },
       {
         "kind": "hn",
-        "title": "The abc conjecture [pdf]",
-        "meta": "587 pts",
-        "desc": "github.com \u00b7 547 comments",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "meta": "1070 pts",
+        "desc": "api-docs.deepseek.com \u00b7 511 comments",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/"
       },
       {
         "kind": "hn",
-        "title": "The extended Riemann hypothesis",
-        "meta": "427 pts",
-        "desc": "math.mit.edu \u00b7 231 comments",
-        "url": "https://math.mit.edu/~drew/erh/"
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "meta": "639 pts",
+        "desc": "gravitylinux.org \u00b7 322 comments",
+        "url": "https://gravitylinux.org/blog/m4-release/"
       },
       {
         "kind": "hn",
-        "title": "Cat Petting Simulator",
-        "meta": "388 pts",
-        "desc": "pet-the-cat.pages.dev \u00b7 127 comments",
-        "url": "https://pet-the-cat.pages.dev/"
+        "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+        "meta": "582 pts",
+        "desc": "vurt.org \u00b7 152 comments",
+        "url": "https://vurt.org/articles/leaving-canonical/"
       }
     ],
     "launches": [
       {
         "kind": "rising",
         "title": "tiann/iDroid",
-        "meta": "11.1k\u2605",
+        "meta": "12.8k\u2605",
         "desc": "Open an app. You're in iOS.",
         "url": "https://github.com/tiann/iDroid"
       },
       {
         "kind": "rising",
         "title": "51bodila/all-uncensored-ai",
-        "meta": "6.1k\u2605",
+        "meta": "6.6k\u2605",
         "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
         "url": "https://github.com/51bodila/all-uncensored-ai"
       },
       {
         "kind": "rising",
         "title": "RitOnchain/awesome-claude-trading",
-        "meta": "4.5k\u2605",
+        "meta": "4.6k\u2605",
         "desc": "Curated list of awesome Claude trading resources.",
         "url": "https://github.com/RitOnchain/awesome-claude-trading"
       },
       {
         "kind": "rising",
         "title": "51bodila/quant-trading-math",
-        "meta": "3.7k\u2605",
+        "meta": "3.9k\u2605",
         "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
         "url": "https://github.com/51bodila/quant-trading-math"
       }
     ]
   },
   "notes": {
-    "ai": "1 of 1 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 23h",
-    "hn": "Top 4 of 16 stories, past 24 hours",
+    "ai": "3 of 3 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 25h",
+    "hn": "Top 4 of 15 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
       "name": "orca",
-      "gained": 1807
+      "gained": 3306
     },
     {
       "name": "iDroid",
-      "gained": 1466
+      "gained": 1622
     },
     {
       "name": "ponytail",
-      "gained": 1239
+      "gained": 1553
     },
     {
       "name": "rea",
-      "gained": 872
+      "gained": 1155
     },
     {
-      "name": "archify",
-      "gained": 819
+      "name": "VoiceStudio",
+      "gained": 928
     },
     {
       "name": "skills",
-      "gained": 642
+      "gained": 880
     },
     {
-      "name": "ECC",
-      "gained": 547
+      "name": "archify",
+      "gained": 749
     },
     {
-      "name": "all-uncensored-ai",
-      "gained": 528
+      "name": "hermes-agent",
+      "gained": 651
     }
   ],
   "ticker": [],
