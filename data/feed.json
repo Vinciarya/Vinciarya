@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-14",
-  "edition": 438,
+  "generated": "2026-12-15",
+  "edition": 439,
   "lead": {
     "headline": "ORCA SURGES TO #1 ON GITHUB",
     "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 3,306 stars in the last day to reach 182,417 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 3,374 stars in the last day to reach 185,791 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "source": "stablyai/orca",
     "url": "https://github.com/stablyai/orca"
   },
@@ -12,155 +12,148 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "Young viewers are losing interest in AI-made content",
-        "meta": "556 pts",
-        "desc": "kidscreen.com \u00b7 721 comments",
-        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "meta": "883 pts",
+        "desc": "simonwillison.net \u00b7 414 comments",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
       },
       {
         "kind": "hn",
-        "title": "AI is writing the equivalent of the public internet every 15 days",
-        "meta": "430 pts",
-        "desc": "sid.ai \u00b7 283 comments",
-        "url": "https://www.sid.ai/research/llm-output-vs-human-text"
-      },
-      {
-        "kind": "hn",
-        "title": "Ask HN: How do you deal with AI anxiety?",
-        "meta": "189 pts",
-        "desc": "news.ycombinator.com \u00b7 240 comments",
-        "url": "https://news.ycombinator.com/item?id=50890747"
+        "title": "Go Contributions in the LLM Era",
+        "meta": "205 pts",
+        "desc": "go.dev \u00b7 43 comments",
+        "url": "https://go.dev/blog/llm-era"
       }
     ],
     "trending": [
       {
         "kind": "trending",
-        "title": "DietrichGebert/ponytail",
-        "meta": "+1,553\u2605",
-        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "url": "https://github.com/DietrichGebert/ponytail"
-      },
-      {
-        "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,155\u2605",
+        "meta": "+1,221\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
-        "title": "debpalash/VoiceStudio",
-        "meta": "+928\u2605",
-        "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-        "url": "https://github.com/debpalash/VoiceStudio"
+        "title": "mattpocock/skills",
+        "meta": "+1,132\u2605",
+        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+        "url": "https://github.com/mattpocock/skills"
       },
       {
         "kind": "trending",
-        "title": "mattpocock/skills",
-        "meta": "+880\u2605",
-        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-        "url": "https://github.com/mattpocock/skills"
+        "title": "DietrichGebert/ponytail",
+        "meta": "+854\u2605",
+        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "url": "https://github.com/DietrichGebert/ponytail"
+      },
+      {
+        "kind": "trending",
+        "title": "NousResearch/hermes-agent",
+        "meta": "+820\u2605",
+        "desc": "The agent that grows with you",
+        "url": "https://github.com/NousResearch/hermes-agent"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-        "meta": "1214 pts",
-        "desc": "tadhglewis.dev \u00b7 178 comments",
-        "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "meta": "1229 pts",
+        "desc": "github.com \u00b7 572 comments",
+        "url": "https://github.com/lostfnm/hotd0g"
       },
       {
         "kind": "hn",
-        "title": "DeepSeek-v4.1-Flash-1214",
-        "meta": "1070 pts",
-        "desc": "api-docs.deepseek.com \u00b7 511 comments",
-        "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        "title": "Principles of Loop Engineering",
+        "meta": "461 pts",
+        "desc": "jonathannen.com \u00b7 308 comments",
+        "url": "https://jonathannen.com/principles-of-loop-engineering/"
       },
       {
         "kind": "hn",
-        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-        "meta": "639 pts",
-        "desc": "gravitylinux.org \u00b7 322 comments",
-        "url": "https://gravitylinux.org/blog/m4-release/"
+        "title": "Ask HN: How do I stop getting dumber",
+        "meta": "401 pts",
+        "desc": "news.ycombinator.com \u00b7 308 comments",
+        "url": "https://news.ycombinator.com/item?id=50906074"
       },
       {
         "kind": "hn",
-        "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
-        "meta": "582 pts",
-        "desc": "vurt.org \u00b7 152 comments",
-        "url": "https://vurt.org/articles/leaving-canonical/"
+        "title": "OpenPilot 1.0",
+        "meta": "208 pts",
+        "desc": "blog.comma.ai \u00b7 56 comments",
+        "url": "https://blog.comma.ai/openpilot1.0/"
       }
     ],
     "launches": [
       {
         "kind": "rising",
         "title": "tiann/iDroid",
-        "meta": "12.8k\u2605",
+        "meta": "13.9k\u2605",
         "desc": "Open an app. You're in iOS.",
         "url": "https://github.com/tiann/iDroid"
       },
       {
         "kind": "rising",
         "title": "51bodila/all-uncensored-ai",
-        "meta": "6.6k\u2605",
+        "meta": "7.0k\u2605",
         "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
         "url": "https://github.com/51bodila/all-uncensored-ai"
       },
       {
         "kind": "rising",
-        "title": "RitOnchain/awesome-claude-trading",
-        "meta": "4.6k\u2605",
-        "desc": "Curated list of awesome Claude trading resources.",
-        "url": "https://github.com/RitOnchain/awesome-claude-trading"
+        "title": "walidboulanouar/freefall",
+        "meta": "5.6k\u2605",
+        "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "url": "https://github.com/walidboulanouar/freefall"
       },
       {
         "kind": "rising",
         "title": "51bodila/quant-trading-math",
-        "meta": "3.9k\u2605",
+        "meta": "4.0k\u2605",
         "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
         "url": "https://github.com/51bodila/quant-trading-math"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 3 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 25h",
-    "hn": "Top 4 of 15 stories, past 24 hours",
+    "ai": "2 of 2 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 28h",
+    "hn": "Top 4 of 9 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
       "name": "orca",
-      "gained": 3306
-    },
-    {
-      "name": "iDroid",
-      "gained": 1622
-    },
-    {
-      "name": "ponytail",
-      "gained": 1553
+      "gained": 3374
     },
     {
       "name": "rea",
-      "gained": 1155
+      "gained": 1221
     },
     {
-      "name": "VoiceStudio",
-      "gained": 928
+      "name": "iDroid",
+      "gained": 1144
     },
     {
       "name": "skills",
-      "gained": 880
+      "gained": 1132
     },
     {
-      "name": "archify",
-      "gained": 749
+      "name": "ponytail",
+      "gained": 854
     },
     {
       "name": "hermes-agent",
-      "gained": 651
+      "gained": 820
+    },
+    {
+      "name": "VoiceStudio",
+      "gained": 744
+    },
+    {
+      "name": "archify",
+      "gained": 726
     }
   ],
   "ticker": [],
