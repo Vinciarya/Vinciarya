@@ -1,159 +1,166 @@
 {
-  "generated": "2026-12-15",
-  "edition": 439,
+  "generated": "2026-12-16",
+  "edition": 440,
   "lead": {
-    "headline": "ORCA SURGES TO #1 ON GITHUB",
-    "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 3,374 stars in the last day to reach 185,791 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "source": "stablyai/orca",
-    "url": "https://github.com/stablyai/orca"
+    "headline": "FREEFALL SURGES TO #1 ON GITHUB",
+    "deck": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
+    "body": "walidboulanouar/freefall is today's fastest-growing repository on GitHub, gaining 8,149 stars in the last day to reach 13,788 total. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "source": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-        "meta": "883 pts",
-        "desc": "simonwillison.net \u00b7 414 comments",
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        "title": "Gemini Decision 2",
+        "meta": "483 pts",
+        "desc": "blog.google \u00b7 140 comments",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
       },
       {
         "kind": "hn",
         "title": "Go Contributions in the LLM Era",
-        "meta": "205 pts",
-        "desc": "go.dev \u00b7 43 comments",
+        "meta": "461 pts",
+        "desc": "go.dev \u00b7 167 comments",
         "url": "https://go.dev/blog/llm-era"
+      },
+      {
+        "kind": "hn",
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "meta": "311 pts",
+        "desc": "radaibench.org \u00b7 176 comments",
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
       }
     ],
     "trending": [
       {
         "kind": "trending",
-        "title": "morluto/rea",
-        "meta": "+1,221\u2605",
-        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "url": "https://github.com/morluto/rea"
+        "title": "stablyai/orca",
+        "meta": "+2,104\u2605",
+        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "kind": "trending",
+        "title": "heygen-com/hyperframes",
+        "meta": "+1,376\u2605",
+        "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "url": "https://github.com/heygen-com/hyperframes"
       },
       {
         "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+1,132\u2605",
+        "meta": "+904\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "kind": "trending",
-        "title": "DietrichGebert/ponytail",
-        "meta": "+854\u2605",
-        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "url": "https://github.com/DietrichGebert/ponytail"
-      },
-      {
-        "kind": "trending",
-        "title": "NousResearch/hermes-agent",
-        "meta": "+820\u2605",
-        "desc": "The agent that grows with you",
-        "url": "https://github.com/NousResearch/hermes-agent"
+        "title": "morluto/rea",
+        "meta": "+839\u2605",
+        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "url": "https://github.com/morluto/rea"
       }
     ],
     "hn": [
       {
         "kind": "hn",
         "title": "Researcher releases iOS zero-day after no response from Apple",
-        "meta": "1229 pts",
-        "desc": "github.com \u00b7 572 comments",
+        "meta": "2307 pts",
+        "desc": "github.com \u00b7 1157 comments",
         "url": "https://github.com/lostfnm/hotd0g"
       },
       {
         "kind": "hn",
-        "title": "Principles of Loop Engineering",
-        "meta": "461 pts",
-        "desc": "jonathannen.com \u00b7 308 comments",
-        "url": "https://jonathannen.com/principles-of-loop-engineering/"
-      },
-      {
-        "kind": "hn",
-        "title": "Ask HN: How do I stop getting dumber",
-        "meta": "401 pts",
-        "desc": "news.ycombinator.com \u00b7 308 comments",
-        "url": "https://news.ycombinator.com/item?id=50906074"
-      },
-      {
-        "kind": "hn",
         "title": "OpenPilot 1.0",
-        "meta": "208 pts",
-        "desc": "blog.comma.ai \u00b7 56 comments",
+        "meta": "947 pts",
+        "desc": "blog.comma.ai \u00b7 327 comments",
         "url": "https://blog.comma.ai/openpilot1.0/"
+      },
+      {
+        "kind": "hn",
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "meta": "917 pts",
+        "desc": "openintelligence.foundation \u00b7 311 comments",
+        "url": "https://openintelligence.foundation/protect-open-models/"
+      },
+      {
+        "kind": "hn",
+        "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "meta": "791 pts",
+        "desc": "youtube.com \u00b7 225 comments",
+        "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
       }
     ],
     "launches": [
       {
-        "kind": "rising",
-        "title": "tiann/iDroid",
-        "meta": "13.9k\u2605",
-        "desc": "Open an app. You're in iOS.",
-        "url": "https://github.com/tiann/iDroid"
+        "kind": "hn",
+        "title": "Show HN: AMDA \u2013 Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+        "meta": "181 pts",
+        "desc": "github.com \u00b7 53 comments",
+        "url": "https://github.com/cleett/amda"
       },
       {
         "kind": "rising",
         "title": "51bodila/all-uncensored-ai",
-        "meta": "7.0k\u2605",
+        "meta": "7.1k\u2605",
         "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
         "url": "https://github.com/51bodila/all-uncensored-ai"
       },
       {
         "kind": "rising",
-        "title": "walidboulanouar/freefall",
-        "meta": "5.6k\u2605",
-        "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "url": "https://github.com/walidboulanouar/freefall"
+        "title": "RitOnchain/awesome-free-ai-apis",
+        "meta": "3.0k\u2605",
+        "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+        "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
       },
       {
         "kind": "rising",
-        "title": "51bodila/quant-trading-math",
-        "meta": "4.0k\u2605",
-        "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-        "url": "https://github.com/51bodila/quant-trading-math"
+        "title": "ACE-Music/ACE-Music-V1-Flash",
+        "meta": "2.8k\u2605",
+        "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
       }
     ]
   },
   "notes": {
-    "ai": "2 of 2 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 28h",
-    "hn": "Top 4 of 9 stories, past 24 hours",
-    "launches": "0 Show HN \u00b7 4 new repos"
+    "ai": "3 of 6 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 16h",
+    "hn": "Top 4 of 20 stories, past 24 hours",
+    "launches": "1 Show HN \u00b7 3 new repos"
   },
   "market": [
     {
+      "name": "freefall",
+      "gained": 8149
+    },
+    {
       "name": "orca",
-      "gained": 3374
+      "gained": 2104
     },
     {
-      "name": "rea",
-      "gained": 1221
-    },
-    {
-      "name": "iDroid",
-      "gained": 1144
+      "name": "hyperframes",
+      "gained": 1376
     },
     {
       "name": "skills",
-      "gained": 1132
+      "gained": 904
+    },
+    {
+      "name": "rea",
+      "gained": 839
+    },
+    {
+      "name": "Agent-Reach",
+      "gained": 544
+    },
+    {
+      "name": "superpowers",
+      "gained": 523
     },
     {
       "name": "ponytail",
-      "gained": 854
-    },
-    {
-      "name": "hermes-agent",
-      "gained": 820
-    },
-    {
-      "name": "VoiceStudio",
-      "gained": 744
-    },
-    {
-      "name": "archify",
-      "gained": 726
+      "gained": 515
     }
   ],
   "ticker": [],
