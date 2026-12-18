@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17",
-  "edition": 441,
+  "generated": "2026-12-18",
+  "edition": 442,
   "lead": {
     "headline": "FREEFALL SURGES TO #1 ON GITHUB",
     "deck": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
-    "body": "walidboulanouar/freefall is today's fastest-growing repository on GitHub, gaining 7,710 stars in the last day to reach 21,498 total. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "body": "walidboulanouar/freefall is today's fastest-growing repository on GitHub, gaining 5,975 stars in the last day to reach 27,473 total. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "source": "walidboulanouar/freefall",
     "url": "https://github.com/walidboulanouar/freefall"
   },
@@ -12,155 +12,155 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "I don't want your goddamn Claude output",
-        "meta": "1466 pts",
-        "desc": "news.ycombinator.com \u00b7 661 comments",
-        "url": "https://news.ycombinator.com/item?id=50927814"
+        "title": "Mistral 5 Nano and Flash",
+        "meta": "1251 pts",
+        "desc": "mistral.ai \u00b7 332 comments",
+        "url": "https://mistral.ai/news/mistral-5/"
       },
       {
         "kind": "hn",
-        "title": "Gemini Titanium",
-        "meta": "695 pts",
-        "desc": "blog.google \u00b7 314 comments",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+        "meta": "733 pts",
+        "desc": "news.ycombinator.com \u00b7 336 comments",
+        "url": "https://news.ycombinator.com/item?id=50933107"
       },
       {
         "kind": "hn",
-        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-        "meta": "594 pts",
-        "desc": "reuters.com \u00b7 229 comments",
-        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+        "title": "Claude Conjectures",
+        "meta": "565 pts",
+        "desc": "anthropic.com \u00b7 333 comments",
+        "url": "https://www.anthropic.com/conjectures"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "stablyai/orca",
-        "meta": "+2,230\u2605",
+        "meta": "+2,852\u2605",
         "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "url": "https://github.com/stablyai/orca"
       },
       {
         "kind": "trending",
-        "title": "heygen-com/hyperframes",
-        "meta": "+1,274\u2605",
-        "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-        "url": "https://github.com/heygen-com/hyperframes"
-      },
-      {
-        "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+993\u2605",
+        "meta": "+1,192\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+895\u2605",
+        "meta": "+1,065\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
+      },
+      {
+        "kind": "trending",
+        "title": "DietrichGebert/ponytail",
+        "meta": "+684\u2605",
+        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "url": "https://github.com/DietrichGebert/ponytail"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "The end of Anna's Archive",
-        "meta": "2976 pts",
-        "desc": "annas-archive.gl \u00b7 727 comments",
-        "url": "https://annas-archive.gl/"
+        "title": "Bill C-22's passage is a generational mistake",
+        "meta": "1449 pts",
+        "desc": "openmedia.org \u00b7 397 comments",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
       },
       {
         "kind": "hn",
-        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-        "meta": "1300 pts",
-        "desc": "news.ycombinator.com \u00b7 524 comments",
-        "url": "https://news.ycombinator.com/item?id=50927980"
+        "title": "Goodbye Electron: Native desktop and web on Rune",
+        "meta": "903 pts",
+        "desc": "opencode.ai \u00b7 522 comments",
+        "url": "https://opencode.ai/changelog/v2.6.0"
       },
       {
         "kind": "hn",
-        "title": "Own Your Phone",
-        "meta": "1082 pts",
-        "desc": "ownyourphone.org \u00b7 286 comments",
-        "url": "https://www.ownyourphone.org/"
+        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+        "meta": "690 pts",
+        "desc": "news.ycombinator.com \u00b7 271 comments",
+        "url": "https://news.ycombinator.com/item?id=50936177"
       },
       {
         "kind": "hn",
-        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-        "meta": "566 pts",
-        "desc": "radaibench.org \u00b7 343 comments",
-        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/"
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "meta": "439 pts",
+        "desc": "terra.security \u00b7 215 comments",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
       }
     ],
     "launches": [
       {
         "kind": "rising",
         "title": "saadkamal/opensky",
-        "meta": "3.7k\u2605",
+        "meta": "5.1k\u2605",
         "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
         "url": "https://github.com/saadkamal/opensky"
       },
       {
         "kind": "rising",
-        "title": "ACE-Music/ACE-Music-V1-Flash",
-        "meta": "3.5k\u2605",
-        "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+        "title": "lymvista/DeskDive",
+        "meta": "2.5k\u2605",
+        "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "url": "https://github.com/lymvista/DeskDive"
       },
       {
         "kind": "rising",
         "title": "anomalyco/blood",
-        "meta": "2.3k\u2605",
+        "meta": "2.4k\u2605",
         "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
         "url": "https://github.com/anomalyco/blood"
       },
       {
         "kind": "rising",
-        "title": "lostfnm/hotd0g",
-        "meta": "2.2k\u2605",
-        "desc": "",
-        "url": "https://github.com/lostfnm/hotd0g"
+        "title": "azakhary/humanoit",
+        "meta": "1.8k\u2605",
+        "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "url": "https://github.com/azakhary/humanoit"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 7 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 19h",
+    "ai": "3 of 5 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 24h",
     "hn": "Top 4 of 20 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
       "name": "freefall",
-      "gained": 7710
+      "gained": 5975
     },
     {
       "name": "orca",
-      "gained": 2230
+      "gained": 2852
     },
     {
-      "name": "hyperframes",
-      "gained": 1274
+      "name": "opensky",
+      "gained": 1429
     },
     {
       "name": "skills",
-      "gained": 993
+      "gained": 1192
     },
     {
       "name": "rea",
-      "gained": 895
-    },
-    {
-      "name": "ACE-Music-V1-Flash",
-      "gained": 694
+      "gained": 1065
     },
     {
       "name": "ponytail",
-      "gained": 572
+      "gained": 684
     },
     {
-      "name": "deepseek-harness",
-      "gained": 450
+      "name": "hyperframes",
+      "gained": 646
+    },
+    {
+      "name": "superpowers",
+      "gained": 641
     }
   ],
   "ticker": [],
