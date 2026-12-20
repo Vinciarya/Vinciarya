@@ -1,177 +1,177 @@
 {
-  "generated": "2026-12-19",
-  "edition": 443,
+  "generated": "2026-12-20",
+  "edition": 444,
   "lead": {
-    "headline": "FREEFALL SURGES TO #1 ON GITHUB",
-    "deck": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent fo",
-    "body": "walidboulanouar/freefall is today's fastest-growing repository on GitHub, gaining 4,087 stars in the last day to reach 31,560 total. The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "source": "walidboulanouar/freefall",
-    "url": "https://github.com/walidboulanouar/freefall"
+    "headline": "RATTLE SURGES TO #1 ON GITHUB",
+    "deck": "+9,455 stars in the last day",
+    "body": "anthropics/rattle is today's fastest-growing repository on GitHub, gaining 9,455 stars in the last day to reach 22,263 total.",
+    "source": "anthropics/rattle",
+    "url": "https://github.com/anthropics/rattle"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "Gemini Helium",
-        "meta": "663 pts",
-        "desc": "blog.google \u00b7 551 comments",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "meta": "2312 pts",
+        "desc": "twitter.com \u00b7 784 comments",
+        "url": "https://twitter.com/mark_k/status/2134189805395120497"
       },
       {
         "kind": "hn",
-        "title": "Anthropic's Rattle Language",
-        "meta": "633 pts",
-        "desc": "github.com \u00b7 372 comments",
-        "url": "https://github.com/anthropics/rattle"
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "meta": "1846 pts",
+        "desc": "github.com \u00b7 439 comments",
+        "url": "https://github.com/the-shop/mitnc"
       },
       {
         "kind": "hn",
-        "title": "Lies, damned lies, and AI benchmarks",
-        "meta": "520 pts",
-        "desc": "hamel.dev \u00b7 186 comments",
-        "url": "https://hamel.dev/blog/posts/benchmarks/"
+        "title": "Don't pay Claude API rates",
+        "meta": "688 pts",
+        "desc": "lukasschwab.me \u00b7 318 comments",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "stablyai/orca",
-        "meta": "+2,130\u2605",
+        "meta": "+2,257\u2605",
         "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "url": "https://github.com/stablyai/orca"
       },
       {
         "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+1,088\u2605",
+        "meta": "+951\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+935\u2605",
+        "meta": "+836\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
-        "title": "DietrichGebert/ponytail",
-        "meta": "+566\u2605",
-        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "url": "https://github.com/DietrichGebert/ponytail"
+        "title": "debpalash/VoiceStudio",
+        "meta": "+655\u2605",
+        "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "url": "https://github.com/debpalash/VoiceStudio"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "Long Live Anna's Archive",
-        "meta": "1202 pts",
-        "desc": "murugappan.com \u00b7 319 comments",
-        "url": "https://murugappan.com/long-live-annas-archive/"
+        "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+        "meta": "1360 pts",
+        "desc": "news.ycombinator.com \u00b7 431 comments",
+        "url": "https://news.ycombinator.com/item?id=50968353"
       },
       {
         "kind": "hn",
-        "title": "Anna's Archive Torrent Swarm Triage",
-        "meta": "1046 pts",
-        "desc": "project-elyx.github.io \u00b7 303 comments",
-        "url": "https://project-elyx.github.io/ATor/"
+        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+        "meta": "1125 pts",
+        "desc": "news.ycombinator.com \u00b7 342 comments",
+        "url": "https://news.ycombinator.com/item?id=50962809"
       },
       {
         "kind": "hn",
-        "title": "Everything Is Shit Now",
-        "meta": "811 pts",
-        "desc": "enshittification.peng.ly \u00b7 477 comments",
-        "url": "https://enshittification.peng.ly/"
+        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+        "meta": "602 pts",
+        "desc": "news.ycombinator.com \u00b7 106 comments",
+        "url": "https://news.ycombinator.com/item?id=50968901"
       },
       {
         "kind": "hn",
-        "title": "Muse Glimmer 1.5",
-        "meta": "476 pts",
-        "desc": "dev.meta.ai \u00b7 148 comments",
-        "url": "https://dev.meta.ai/models/muse-glimmer"
+        "title": "The wastefulness of tech",
+        "meta": "429 pts",
+        "desc": "tadaima.bearblog.dev \u00b7 286 comments",
+        "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"
       }
     ],
     "launches": [
       {
-        "kind": "hn",
-        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-        "meta": "277 pts",
-        "desc": "github.com \u00b7 86 comments",
-        "url": "https://github.com/V3sr/chonk.cpp"
+        "kind": "rising",
+        "title": "walidboulanouar/freefall",
+        "meta": "34.5k\u2605",
+        "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "url": "https://github.com/walidboulanouar/freefall"
       },
       {
         "kind": "rising",
         "title": "saadkamal/opensky",
-        "meta": "5.8k\u2605",
+        "meta": "6.3k\u2605",
         "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
         "url": "https://github.com/saadkamal/opensky"
       },
       {
         "kind": "rising",
-        "title": "lymvista/DeskDive",
-        "meta": "3.6k\u2605",
-        "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-        "url": "https://github.com/lymvista/DeskDive"
+        "title": "jonathanmuller/NoModem",
+        "meta": "6.2k\u2605",
+        "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "url": "https://github.com/jonathanmuller/NoModem"
       },
       {
         "kind": "rising",
-        "title": "jonathanmuller/NoModem",
-        "meta": "3.1k\u2605",
-        "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-        "url": "https://github.com/jonathanmuller/NoModem"
+        "title": "azakhary/humanoit",
+        "meta": "4.5k\u2605",
+        "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "url": "https://github.com/azakhary/humanoit"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 7 AI stories, past 24 hours",
+    "ai": "3 of 5 AI stories, past 24 hours",
     "trending": "Stars gained in the last 24h",
     "hn": "Top 4 of 20 stories, past 24 hours",
-    "launches": "1 Show HN \u00b7 3 new repos"
+    "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
+      "name": "rattle",
+      "gained": 9455
+    },
+    {
+      "name": "NoModem",
+      "gained": 3145
+    },
+    {
       "name": "freefall",
-      "gained": 4087
+      "gained": 2970
     },
     {
       "name": "orca",
-      "gained": 2130
+      "gained": 2257
     },
     {
       "name": "skills",
-      "gained": 1088
-    },
-    {
-      "name": "DeskDive",
-      "gained": 1066
+      "gained": 951
     },
     {
       "name": "rea",
-      "gained": 935
+      "gained": 836
     },
     {
-      "name": "opensky",
-      "gained": 729
+      "name": "VoiceStudio",
+      "gained": 655
     },
     {
       "name": "ponytail",
-      "gained": 566
-    },
-    {
-      "name": "superpowers",
-      "gained": 562
+      "gained": 623
     }
   ],
   "ticker": [],
   "infra": [
     {
-      "name": "Anthropic",
-      "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+      "name": "OpenAI",
+      "title": "Elevated errors and latency across several APIs",
       "impact": "major",
-      "minutes": 31,
+      "minutes": 162,
       "ongoing": false,
-      "url": "https://stspg.io/k6r9sjm5jcsg"
+      "url": ""
     }
   ]
 }
