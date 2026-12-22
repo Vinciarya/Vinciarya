@@ -1,166 +1,166 @@
 {
-  "generated": "2026-12-21",
-  "edition": 445,
+  "generated": "2026-12-22",
+  "edition": 446,
   "lead": {
-    "headline": "RATTLE SURGES TO #1 ON GITHUB",
-    "deck": "+4,995 stars in the last day",
-    "body": "anthropics/rattle is today's fastest-growing repository on GitHub, gaining 4,995 stars in the last day to reach 27,258 total.",
-    "source": "anthropics/rattle",
-    "url": "https://github.com/anthropics/rattle"
+    "headline": "MITNC SURGES TO #1 ON GITHUB",
+    "deck": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro",
+    "body": "the-shop/mitnc is today's fastest-growing repository on GitHub, gaining 4,445 stars in the last day to reach 20,594 total. MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "source": "the-shop/mitnc",
+    "url": "https://github.com/the-shop/mitnc"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "Block Anthropic traffic from your websites",
-        "meta": "1535 pts",
-        "desc": "github.com \u00b7 619 comments",
-        "url": "https://github.com/LEXUGE/robotic"
+        "title": "I hope Anthropic don\u2019t bring an end to our luck",
+        "meta": "887 pts",
+        "desc": "simmsreeve.com \u00b7 461 comments",
+        "url": "https://simmsreeve.com/blog/lucky/"
       },
       {
         "kind": "hn",
-        "title": "Goodbye, Anthropic",
-        "meta": "1241 pts",
-        "desc": "verne.sh \u00b7 600 comments",
-        "url": "https://verne.sh/goodbye-anthropic/"
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "meta": "686 pts",
+        "desc": "commontraces.org \u00b7 245 comments",
+        "url": "https://commontraces.org/"
       },
       {
         "kind": "hn",
-        "title": "I got a live feed of everyone's Gemini chat titles",
-        "meta": "724 pts",
-        "desc": "paul.koeck.dev \u00b7 182 comments",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        "title": "OpenAI Voyager",
+        "meta": "621 pts",
+        "desc": "openai.com \u00b7 407 comments",
+        "url": "https://openai.com/index/voyager/"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "stablyai/orca",
-        "meta": "+3,065\u2605",
+        "meta": "+2,944\u2605",
         "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "url": "https://github.com/stablyai/orca"
       },
       {
         "kind": "trending",
         "title": "debpalash/VoiceStudio",
-        "meta": "+1,449\u2605",
+        "meta": "+1,621\u2605",
         "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "url": "https://github.com/debpalash/VoiceStudio"
       },
       {
         "kind": "trending",
-        "title": "azakhary/humanoit",
-        "meta": "+1,208\u2605",
-        "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-        "url": "https://github.com/azakhary/humanoit"
+        "title": "morluto/rea",
+        "meta": "+1,111\u2605",
+        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
-        "title": "morluto/rea",
-        "meta": "+999\u2605",
-        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "url": "https://github.com/morluto/rea"
+        "title": "mattpocock/skills",
+        "meta": "+813\u2605",
+        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+        "url": "https://github.com/mattpocock/skills"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "It's already too late",
-        "meta": "751 pts",
-        "desc": "geohot.github.io \u00b7 713 comments",
-        "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+        "title": "\"I can't give you that tokenizer\"",
+        "meta": "1854 pts",
+        "desc": "claude.ai \u00b7 547 comments",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
       },
       {
         "kind": "hn",
-        "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-        "meta": "728 pts",
-        "desc": "lemmy.ml \u00b7 362 comments",
-        "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+        "title": "Not a great way for paying back what you learned from others",
+        "meta": "1337 pts",
+        "desc": "twitter.com \u00b7 556 comments",
+        "url": "https://twitter.com/arthurmensch/status/2134902728568774739"
       },
       {
         "kind": "hn",
-        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-        "meta": "552 pts",
-        "desc": "danclark.org \u00b7 202 comments",
-        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "meta": "1156 pts",
+        "desc": "anthropic.com \u00b7 1264 comments",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
       },
       {
         "kind": "hn",
-        "title": "Ask HN: What are your predictions for 2027?",
-        "meta": "534 pts",
-        "desc": "news.ycombinator.com \u00b7 1127 comments",
-        "url": "https://news.ycombinator.com/item?id=50977627"
+        "title": "Pi Roam",
+        "meta": "806 pts",
+        "desc": "pi.dev \u00b7 227 comments",
+        "url": "https://pi.dev/roam"
       }
     ],
     "launches": [
       {
-        "kind": "hn",
-        "title": "Show HN: A web browser for going down rabbit holes",
-        "meta": "458 pts",
-        "desc": "news.ycombinator.com \u00b7 197 comments",
-        "url": "https://news.ycombinator.com/item?id=50975131"
-      },
-      {
         "kind": "rising",
-        "title": "walidboulanouar/freefall",
-        "meta": "37.1k\u2605",
-        "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-        "url": "https://github.com/walidboulanouar/freefall"
-      },
-      {
-        "kind": "rising",
-        "title": "the-shop/mitnc",
-        "meta": "16.1k\u2605",
-        "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-        "url": "https://github.com/the-shop/mitnc"
+        "title": "anthropics/rattle",
+        "meta": "30.5k\u2605",
+        "desc": "",
+        "url": "https://github.com/anthropics/rattle"
       },
       {
         "kind": "rising",
         "title": "jonathanmuller/NoModem",
-        "meta": "8.3k\u2605",
+        "meta": "10.0k\u2605",
         "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
         "url": "https://github.com/jonathanmuller/NoModem"
+      },
+      {
+        "kind": "rising",
+        "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+        "meta": "3.1k\u2605",
+        "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+        "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"
+      },
+      {
+        "kind": "rising",
+        "title": "Bndrwe/bob",
+        "meta": "2.9k\u2605",
+        "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+        "url": "https://github.com/Bndrwe/bob"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 10 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 25h",
+    "ai": "3 of 8 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 24h",
     "hn": "Top 4 of 20 stories, past 24 hours",
-    "launches": "1 Show HN \u00b7 3 new repos"
+    "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
+      "name": "mitnc",
+      "gained": 4445
+    },
+    {
       "name": "rattle",
-      "gained": 4995
+      "gained": 3257
     },
     {
       "name": "orca",
-      "gained": 3065
-    },
-    {
-      "name": "freefall",
-      "gained": 2554
+      "gained": 2944
     },
     {
       "name": "NoModem",
-      "gained": 2098
+      "gained": 1704
     },
     {
       "name": "VoiceStudio",
-      "gained": 1449
-    },
-    {
-      "name": "humanoit",
-      "gained": 1208
+      "gained": 1621
     },
     {
       "name": "rea",
-      "gained": 999
+      "gained": 1111
     },
     {
       "name": "skills",
-      "gained": 848
+      "gained": 813
+    },
+    {
+      "name": "ECC",
+      "gained": 582
     }
   ],
   "ticker": [],
