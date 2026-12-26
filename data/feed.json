@@ -1,166 +1,166 @@
 {
-  "generated": "2026-12-25",
-  "edition": 449,
+  "generated": "2026-12-26",
+  "edition": 450,
   "lead": {
-    "headline": "ORCA SURGES TO #1 ON GITHUB",
-    "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,965 stars in the last day to reach 212,100 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "source": "stablyai/orca",
-    "url": "https://github.com/stablyai/orca"
+    "headline": "ALMA SURGES TO #1 ON GITHUB",
+    "deck": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "body": "yetone/alma is today's fastest-growing repository on GitHub, gaining 2,498 stars in the last day to reach 5,511 total. AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "source": "yetone/alma",
+    "url": "https://github.com/yetone/alma"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-        "meta": "1190 pts",
-        "desc": "vectorwire.ai \u00b7 718 comments",
-        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        "title": "Inference Cooperative",
+        "meta": "357 pts",
+        "desc": "docs.inference.coop \u00b7 120 comments",
+        "url": "https://docs.inference.coop/"
       },
       {
         "kind": "hn",
-        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-        "meta": "483 pts",
-        "desc": "github.com \u00b7 210 comments",
-        "url": "https://github.com/openai/codex/issues/70477"
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "meta": "345 pts",
+        "desc": "twitter.com \u00b7 222 comments",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
       },
       {
         "kind": "hn",
-        "title": "OpenAI has banned composing music in Codex",
-        "meta": "346 pts",
-        "desc": "reddit.com \u00b7 215 comments",
-        "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+        "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+        "meta": "303 pts",
+        "desc": "news.ycombinator.com \u00b7 203 comments",
+        "url": "https://news.ycombinator.com/item?id=51050528"
       }
     ],
     "trending": [
       {
         "kind": "trending",
+        "title": "stablyai/orca",
+        "meta": "+1,964\u2605",
+        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "url": "https://github.com/stablyai/orca"
+      },
+      {
+        "kind": "trending",
         "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "meta": "+1,792\u2605",
+        "meta": "+1,360\u2605",
         "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
       },
       {
         "kind": "trending",
+        "title": "pingdotgg/t3code",
+        "meta": "+1,215\u2605",
+        "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "url": "https://github.com/pingdotgg/t3code"
+      },
+      {
+        "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+977\u2605",
+        "meta": "+819\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
-      },
-      {
-        "kind": "trending",
-        "title": "affaan-m/ECC",
-        "meta": "+752\u2605",
-        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "url": "https://github.com/affaan-m/ECC"
-      },
-      {
-        "kind": "trending",
-        "title": "mattpocock/skills",
-        "meta": "+657\u2605",
-        "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-        "url": "https://github.com/mattpocock/skills"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "Tell HN: Merry Christmas",
-        "meta": "1260 pts",
-        "desc": "news.ycombinator.com \u00b7 388 comments",
-        "url": "https://news.ycombinator.com/item?id=51039205"
+        "title": "Freenet 1.0",
+        "meta": "1008 pts",
+        "desc": "freenet.org \u00b7 337 comments",
+        "url": "https://freenet.org/about/news/freenet-1-0/"
       },
       {
         "kind": "hn",
-        "title": "Judge bans Meta glasses in the Netherlands",
-        "meta": "1203 pts",
-        "desc": "thefirewall.eu \u00b7 6 comments",
-        "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+        "title": "Opus disagreed with my decisions changed my project and lied about it",
+        "meta": "856 pts",
+        "desc": "twitter.com \u00b7 389 comments",
+        "url": "https://twitter.com/ky__zo/status/2136193907243286847"
       },
       {
         "kind": "hn",
-        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-        "meta": "807 pts",
-        "desc": "reuters.com \u00b7 1075 comments",
-        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+        "title": "The Grug Brained Developer (2022)",
+        "meta": "638 pts",
+        "desc": "grugbrain.dev \u00b7 201 comments",
+        "url": "https://grugbrain.dev/"
       },
       {
         "kind": "hn",
-        "title": "Meta Glasses Banned in the Netherlands",
-        "meta": "578 pts",
-        "desc": "uitspraken.rechtspraak.nl \u00b7 4 comments",
-        "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602"
+        "title": "Found a backdoor on my NixOS laptop",
+        "meta": "568 pts",
+        "desc": "discourse.nixos.org \u00b7 463 comments",
+        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
       }
     ],
     "launches": [
       {
-        "kind": "hn",
-        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-        "meta": "264 pts",
-        "desc": "mackgrenfell.com \u00b7 91 comments",
-        "url": "https://mackgrenfell.com/berlin-wall"
-      },
-      {
-        "kind": "rising",
-        "title": "the-shop/mitnc",
-        "meta": "24.4k\u2605",
-        "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-        "url": "https://github.com/the-shop/mitnc"
-      },
-      {
         "kind": "rising",
         "title": "21ar/open-ui",
-        "meta": "4.4k\u2605",
+        "meta": "4.8k\u2605",
         "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
         "url": "https://github.com/21ar/open-ui"
       },
       {
         "kind": "rising",
-        "title": "yetone/alma",
-        "meta": "3.0k\u2605",
-        "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-        "url": "https://github.com/yetone/alma"
+        "title": "fursonek/smooth",
+        "meta": "3.8k\u2605",
+        "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "url": "https://github.com/fursonek/smooth"
+      },
+      {
+        "kind": "rising",
+        "title": "cvhris144/uncensored-ai-photo-video-generators",
+        "meta": "2.7k\u2605",
+        "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+        "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+      },
+      {
+        "kind": "rising",
+        "title": "vunokfertoas/codex-jailbreak",
+        "meta": "1.6k\u2605",
+        "desc": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
+        "url": "https://github.com/vunokfertoas/codex-jailbreak"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 3 AI stories, past 24 hours",
+    "ai": "3 of 4 AI stories, past 24 hours",
     "trending": "Stars gained in the last 24h",
-    "hn": "Top 4 of 18 stories, past 24 hours",
-    "launches": "1 Show HN \u00b7 3 new repos"
+    "hn": "Top 4 of 20 stories, past 24 hours",
+    "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
+      "name": "alma",
+      "gained": 2498
+    },
+    {
       "name": "orca",
-      "gained": 2965
+      "gained": 1964
     },
     {
       "name": "ui-ux-pro-max-skill",
-      "gained": 1792
+      "gained": 1360
+    },
+    {
+      "name": "t3code",
+      "gained": 1215
     },
     {
       "name": "rea",
-      "gained": 977
+      "gained": 819
     },
     {
       "name": "ECC",
-      "gained": 752
+      "gained": 798
     },
     {
       "name": "skills",
-      "gained": 657
-    },
-    {
-      "name": "mitnc",
-      "gained": 656
-    },
-    {
-      "name": "prompts.chat",
-      "gained": 650
+      "gained": 528
     },
     {
       "name": "awesome-design-md",
-      "gained": 632
+      "gained": 472
     }
   ],
   "ticker": [],
