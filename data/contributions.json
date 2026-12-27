@@ -1,22 +1,22 @@
 {
   "username": "Vinciarya",
-  "generated_at": "2026-12-26T13:00:48Z",
+  "generated_at": "2026-12-27T13:15:01Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
-  "total_contributions": 1986,
-  "active_days": 203,
-  "avg_per_active_day": 9.8,
+  "total_contributions": 1993,
+  "active_days": 201,
+  "avg_per_active_day": 9.9,
   "current_streak": {
-    "length": 152,
+    "length": 153,
     "start": "2026-07-28",
-    "end": "2026-12-26"
+    "end": "2026-12-27"
   },
   "longest_streak": {
-    "length": 152,
+    "length": 153,
     "start": "2026-07-28",
-    "end": "2026-12-26"
+    "end": "2026-12-27"
   },
   "best_day": {
     "date": "2026-11-23",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 4
+      "total": 0
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 416
+      "total": 427
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 2
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 1
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 1
-    },
     {
       "date": "2025-12-28",
       "count": 0
@@ -1551,7 +1523,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 12
+      "count": 21
     },
     {
       "date": "2026-12-25",
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-12-26",
+      "count": 2
+    },
+    {
+      "date": "2026-12-27",
       "count": 1
     }
   ]
