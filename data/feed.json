@@ -1,166 +1,166 @@
 {
-  "generated": "2026-12-27",
-  "edition": 451,
+  "generated": "2026-12-28",
+  "edition": 452,
   "lead": {
-    "headline": "SMOOTH SURGES TO #1 ON GITHUB",
-    "deck": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-    "body": "fursonek/smooth is today's fastest-growing repository on GitHub, gaining 3,162 stars in the last day to reach 6,992 total. A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-    "source": "fursonek/smooth",
-    "url": "https://github.com/fursonek/smooth"
+    "headline": "ORCA SURGES TO #1 ON GITHUB",
+    "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,742 stars in the last day to reach 218,557 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "source": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca"
   },
   "sections": {
     "ai": [
       {
         "kind": "hn",
-        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-        "meta": "983 pts",
-        "desc": "epoch.ai \u00b7 393 comments",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "meta": "1327 pts",
+        "desc": "twitter.com \u00b7 372 comments",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657"
       },
       {
         "kind": "hn",
-        "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-        "meta": "254 pts",
-        "desc": "futurism.com \u00b7 144 comments",
-        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
+        "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+        "meta": "405 pts",
+        "desc": "epoch.ai \u00b7 314 comments",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
       },
       {
         "kind": "hn",
-        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-        "meta": "232 pts",
-        "desc": "github.com \u00b7 148 comments",
-        "url": "https://github.com/CyberTofue/Superintelligence-1"
+        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "meta": "360 pts",
+        "desc": "twitter.com \u00b7 293 comments",
+        "url": "https://twitter.com/nicodalporto/status/2137242152950452287"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "Panniantong/Agent-Reach",
-        "meta": "+1,822\u2605",
+        "meta": "+2,176\u2605",
         "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
         "url": "https://github.com/Panniantong/Agent-Reach"
       },
       {
         "kind": "trending",
-        "title": "stablyai/orca",
-        "meta": "+1,751\u2605",
-        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "url": "https://github.com/stablyai/orca"
-      },
-      {
-        "kind": "trending",
-        "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "meta": "+1,258\u2605",
-        "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        "title": "morluto/rea",
+        "meta": "+1,215\u2605",
+        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
         "title": "pingdotgg/t3code",
-        "meta": "+960\u2605",
+        "meta": "+1,153\u2605",
         "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
         "url": "https://github.com/pingdotgg/t3code"
+      },
+      {
+        "kind": "trending",
+        "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "meta": "+794\u2605",
+        "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "Tell HN: Everyone is building something and no one is using anything",
-        "meta": "1631 pts",
-        "desc": "news.ycombinator.com \u00b7 1161 comments",
-        "url": "https://news.ycombinator.com/item?id=51061881"
+        "title": "Pulling up the ladder, locking down the future",
+        "meta": "1441 pts",
+        "desc": "joshstrange.com \u00b7 618 comments",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
       },
       {
         "kind": "hn",
-        "title": "If using Opus 5.6, check your projects and skills with a different provider",
-        "meta": "577 pts",
-        "desc": "reddit.com \u00b7 298 comments",
-        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+        "title": "New Collision Attacks on SHA-512",
+        "meta": "608 pts",
+        "desc": "eprint.iacr.org \u00b7 182 comments",
+        "url": "https://eprint.iacr.org/2026/3595"
       },
       {
         "kind": "hn",
-        "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
-        "meta": "369 pts",
-        "desc": "aaronfeller.substack.com \u00b7 383 comments",
-        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "meta": "567 pts",
+        "desc": "chunkofcoal.com \u00b7 103 comments",
+        "url": "http://chunkofcoal.com/posts/gpu-json/"
       },
       {
         "kind": "hn",
-        "title": "Simpler, Faster, Alternative to Nix",
-        "meta": "349 pts",
-        "desc": "namios.dev \u00b7 182 comments",
-        "url": "https://namios.dev/#"
+        "title": "Asahi Linux Progress Linux 7.4",
+        "meta": "510 pts",
+        "desc": "asahilinux.org \u00b7 204 comments",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
       }
     ],
     "launches": [
       {
-        "kind": "hn",
-        "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-        "meta": "240 pts",
-        "desc": "github.com \u00b7 64 comments",
-        "url": "https://github.com/MaxGramser/homeassistant_espscreen"
+        "kind": "rising",
+        "title": "fursonek/smooth",
+        "meta": "9.7k\u2605",
+        "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "url": "https://github.com/fursonek/smooth"
       },
       {
         "kind": "rising",
         "title": "yetone/alma",
-        "meta": "6.4k\u2605",
+        "meta": "7.4k\u2605",
         "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma"
       },
       {
         "kind": "rising",
-        "title": "21ar/open-ui",
-        "meta": "5.1k\u2605",
-        "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-        "url": "https://github.com/21ar/open-ui"
+        "title": "anomalyco/bloodshot",
+        "meta": "5.0k\u2605",
+        "desc": "A code-first film studio written in Blood",
+        "url": "https://github.com/anomalyco/bloodshot"
       },
       {
         "kind": "rising",
-        "title": "anomalyco/bloodshot",
-        "meta": "3.4k\u2605",
-        "desc": "A code-first film studio written in Blood",
-        "url": "https://github.com/anomalyco/bloodshot"
+        "title": "context-dot-dev/blood-browser",
+        "meta": "3.7k\u2605",
+        "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "url": "https://github.com/context-dot-dev/blood-browser"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 4 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 24h",
-    "hn": "Top 4 of 18 stories, past 24 hours",
-    "launches": "1 Show HN \u00b7 3 new repos"
+    "ai": "3 of 6 AI stories, past 24 hours",
+    "trending": "Stars gained in the last 25h",
+    "hn": "Top 4 of 20 stories, past 24 hours",
+    "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
+      "name": "orca",
+      "gained": 2742
+    },
+    {
       "name": "smooth",
-      "gained": 3162
+      "gained": 2667
     },
     {
       "name": "Agent-Reach",
-      "gained": 1822
+      "gained": 2176
     },
     {
-      "name": "orca",
-      "gained": 1751
-    },
-    {
-      "name": "ui-ux-pro-max-skill",
-      "gained": 1258
-    },
-    {
-      "name": "t3code",
-      "gained": 960
+      "name": "bloodshot",
+      "gained": 1524
     },
     {
       "name": "rea",
-      "gained": 926
+      "gained": 1215
+    },
+    {
+      "name": "blood-browser",
+      "gained": 1206
+    },
+    {
+      "name": "t3code",
+      "gained": 1153
     },
     {
       "name": "alma",
-      "gained": 844
-    },
-    {
-      "name": "ECC",
-      "gained": 768
+      "gained": 1055
     }
   ],
   "ticker": [],
