@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-28",
-  "edition": 452,
+  "generated": "2026-12-29",
+  "edition": 453,
   "lead": {
     "headline": "ORCA SURGES TO #1 ON GITHUB",
     "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,742 stars in the last day to reach 218,557 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,903 stars in the last day to reach 221,460 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "source": "stablyai/orca",
     "url": "https://github.com/stablyai/orca"
   },
@@ -12,52 +12,52 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-        "meta": "1327 pts",
-        "desc": "twitter.com \u00b7 372 comments",
-        "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+        "title": "Anthropic is stealing researchers' work and banning their accounts?",
+        "meta": "1974 pts",
+        "desc": "twitter.com \u00b7 571 comments",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211"
       },
       {
         "kind": "hn",
-        "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-        "meta": "405 pts",
-        "desc": "epoch.ai \u00b7 314 comments",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        "title": "Check if Claude Desktop's hidden device check ran on your computer",
+        "meta": "937 pts",
+        "desc": "github.com \u00b7 325 comments",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check"
       },
       {
         "kind": "hn",
-        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-        "meta": "360 pts",
-        "desc": "twitter.com \u00b7 293 comments",
-        "url": "https://twitter.com/nicodalporto/status/2137242152950452287"
+        "title": "Removing a fraud prevention test from Claude",
+        "meta": "554 pts",
+        "desc": "support.claude.com \u00b7 371 comments",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "Panniantong/Agent-Reach",
-        "meta": "+2,176\u2605",
+        "meta": "+1,635\u2605",
         "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
         "url": "https://github.com/Panniantong/Agent-Reach"
       },
       {
         "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,215\u2605",
+        "meta": "+1,543\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
         "title": "pingdotgg/t3code",
-        "meta": "+1,153\u2605",
+        "meta": "+1,340\u2605",
         "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
         "url": "https://github.com/pingdotgg/t3code"
       },
       {
         "kind": "trending",
         "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "meta": "+794\u2605",
+        "meta": "+1,041\u2605",
         "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
       }
@@ -65,59 +65,59 @@
     "hn": [
       {
         "kind": "hn",
-        "title": "Pulling up the ladder, locking down the future",
-        "meta": "1441 pts",
-        "desc": "joshstrange.com \u00b7 618 comments",
-        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+        "title": "Time to DeClaude",
+        "meta": "1671 pts",
+        "desc": "de-claude.net \u00b7 376 comments",
+        "url": "https://de-claude.net/"
       },
       {
         "kind": "hn",
-        "title": "New Collision Attacks on SHA-512",
-        "meta": "608 pts",
-        "desc": "eprint.iacr.org \u00b7 182 comments",
-        "url": "https://eprint.iacr.org/2026/3595"
+        "title": "U.S. has launched military strike on Cuba",
+        "meta": "894 pts",
+        "desc": "nytimes.com \u00b7 36 comments",
+        "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
       },
       {
         "kind": "hn",
-        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-        "meta": "567 pts",
-        "desc": "chunkofcoal.com \u00b7 103 comments",
-        "url": "http://chunkofcoal.com/posts/gpu-json/"
+        "title": "Claymation with Three.js",
+        "meta": "823 pts",
+        "desc": "github.com \u00b7 139 comments",
+        "url": "https://github.com/fournarin/claymation"
       },
       {
         "kind": "hn",
-        "title": "Asahi Linux Progress Linux 7.4",
-        "meta": "510 pts",
-        "desc": "asahilinux.org \u00b7 204 comments",
-        "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+        "title": "Linux man-pages are no longer maintained due to lack of funding",
+        "meta": "797 pts",
+        "desc": "lwn.net \u00b7 366 comments",
+        "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
       }
     ],
     "launches": [
       {
         "kind": "rising",
         "title": "fursonek/smooth",
-        "meta": "9.7k\u2605",
+        "meta": "11.2k\u2605",
         "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
         "url": "https://github.com/fursonek/smooth"
       },
       {
         "kind": "rising",
         "title": "yetone/alma",
-        "meta": "7.4k\u2605",
+        "meta": "7.9k\u2605",
         "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
         "url": "https://github.com/yetone/alma"
       },
       {
         "kind": "rising",
         "title": "anomalyco/bloodshot",
-        "meta": "5.0k\u2605",
+        "meta": "6.3k\u2605",
         "desc": "A code-first film studio written in Blood",
         "url": "https://github.com/anomalyco/bloodshot"
       },
       {
         "kind": "rising",
         "title": "context-dot-dev/blood-browser",
-        "meta": "3.7k\u2605",
+        "meta": "4.5k\u2605",
         "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser"
       }
@@ -125,42 +125,42 @@
   },
   "notes": {
     "ai": "3 of 6 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 25h",
+    "trending": "Stars gained in the last 24h",
     "hn": "Top 4 of 20 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
   },
   "market": [
     {
       "name": "orca",
-      "gained": 2742
-    },
-    {
-      "name": "smooth",
-      "gained": 2667
+      "gained": 2903
     },
     {
       "name": "Agent-Reach",
-      "gained": 2176
+      "gained": 1635
     },
     {
-      "name": "bloodshot",
-      "gained": 1524
+      "name": "smooth",
+      "gained": 1590
     },
     {
       "name": "rea",
-      "gained": 1215
+      "gained": 1543
     },
     {
-      "name": "blood-browser",
-      "gained": 1206
+      "name": "bloodshot",
+      "gained": 1355
     },
     {
       "name": "t3code",
-      "gained": 1153
+      "gained": 1340
     },
     {
-      "name": "alma",
-      "gained": 1055
+      "name": "ui-ux-pro-max-skill",
+      "gained": 1041
+    },
+    {
+      "name": "skills",
+      "gained": 984
     }
   ],
   "ticker": [],
