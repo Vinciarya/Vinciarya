@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-30",
-  "edition": 454,
+  "generated": "2026-12-31",
+  "edition": 455,
   "lead": {
     "headline": "ORCA SURGES TO #1 ON GITHUB",
     "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,972 stars in the last day to reach 224,432 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,784 stars in the last day to reach 227,216 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "source": "stablyai/orca",
     "url": "https://github.com/stablyai/orca"
   },
@@ -12,114 +12,114 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-        "meta": "950 pts",
-        "desc": "twitter.com \u00b7 420 comments",
-        "url": "https://twitter.com/dennisivy11/status/2137618379943084101"
+        "title": "How LLMs work, an intuitive and visual guide",
+        "meta": "998 pts",
+        "desc": "jonathanlhuang.com \u00b7 213 comments",
+        "url": "https://www.jonathanlhuang.com/llms/"
       },
       {
         "kind": "hn",
-        "title": "Why Anthropic is a bad company",
-        "meta": "714 pts",
-        "desc": "osano.ai \u00b7 329 comments",
-        "url": "https://osano.ai/words/anthropic-is-evil"
+        "title": "Shrooms.md \u2013 recreational drugs for your agent",
+        "meta": "548 pts",
+        "desc": "github.com \u00b7 162 comments",
+        "url": "https://github.com/xraymemory/shrooms.md"
       },
       {
         "kind": "hn",
-        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-        "meta": "708 pts",
-        "desc": "notebookcheck.net \u00b7 408 comments",
-        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+        "title": "SpaceX used Anthropic AI to train Grok",
+        "meta": "513 pts",
+        "desc": "nytimes.com \u00b7 417 comments",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+1,582\u2605",
+        "meta": "+1,449\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+1,512\u2605",
+        "meta": "+1,438\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
         "title": "pingdotgg/t3code",
-        "meta": "+1,512\u2605",
+        "meta": "+1,244\u2605",
         "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
         "url": "https://github.com/pingdotgg/t3code"
       },
       {
         "kind": "trending",
-        "title": "Panniantong/Agent-Reach",
-        "meta": "+1,475\u2605",
-        "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
-        "url": "https://github.com/Panniantong/Agent-Reach"
+        "title": "firecrawl/firecrawl",
+        "meta": "+1,084\u2605",
+        "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "url": "https://github.com/firecrawl/firecrawl"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "Unauthorized exfiltration from a testing environment",
-        "meta": "1656 pts",
-        "desc": "blog.google \u00b7 831 comments",
-        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        "title": "Ladybird is now available for Windows",
+        "meta": "1129 pts",
+        "desc": "ladybird.org \u00b7 520 comments",
+        "url": "https://ladybird.org/posts/windows-alpha/"
       },
       {
         "kind": "hn",
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "meta": "1094 pts",
-        "desc": "wakefield.co \u00b7 463 comments",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+        "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+        "meta": "567 pts",
+        "desc": "washingtonpost.com \u00b7 295 comments",
+        "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
       },
       {
         "kind": "hn",
-        "title": "Europe's Electricity, Live",
-        "meta": "710 pts",
-        "desc": "380kv.eu \u00b7 309 comments",
-        "url": "https://380kv.eu/"
+        "title": "Cryptographic Algorithm Transitions",
+        "meta": "559 pts",
+        "desc": "csrc.nist.gov \u00b7 346 comments",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions"
       },
       {
         "kind": "hn",
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "meta": "645 pts",
-        "desc": "theverge.com \u00b7 256 comments",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "meta": "497 pts",
+        "desc": "reddit.com \u00b7 125 comments",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
       }
     ],
     "launches": [
       {
         "kind": "rising",
-        "title": "fursonek/smooth",
-        "meta": "12.6k\u2605",
-        "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-        "url": "https://github.com/fursonek/smooth"
-      },
-      {
-        "kind": "rising",
-        "title": "yetone/alma",
-        "meta": "8.2k\u2605",
-        "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-        "url": "https://github.com/yetone/alma"
-      },
-      {
-        "kind": "rising",
         "title": "anomalyco/bloodshot",
-        "meta": "7.2k\u2605",
+        "meta": "8.0k\u2605",
         "desc": "A code-first film studio written in Blood",
         "url": "https://github.com/anomalyco/bloodshot"
       },
       {
         "kind": "rising",
         "title": "context-dot-dev/blood-browser",
-        "meta": "5.2k\u2605",
+        "meta": "5.7k\u2605",
         "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
         "url": "https://github.com/context-dot-dev/blood-browser"
+      },
+      {
+        "kind": "rising",
+        "title": "zhinea/tinydroid",
+        "meta": "4.0k\u2605",
+        "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+        "url": "https://github.com/zhinea/tinydroid"
+      },
+      {
+        "kind": "rising",
+        "title": "everettjf/PocketNT",
+        "meta": "3.7k\u2605",
+        "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "url": "https://github.com/everettjf/PocketNT"
       }
     ]
   },
@@ -132,35 +132,35 @@
   "market": [
     {
       "name": "orca",
-      "gained": 2972
+      "gained": 2784
     },
     {
       "name": "skills",
-      "gained": 1582
+      "gained": 1449
     },
     {
       "name": "rea",
-      "gained": 1512
+      "gained": 1438
     },
     {
       "name": "t3code",
-      "gained": 1512
+      "gained": 1244
     },
     {
-      "name": "Agent-Reach",
-      "gained": 1475
+      "name": "tinydroid",
+      "gained": 1110
     },
     {
-      "name": "smooth",
-      "gained": 1312
+      "name": "firecrawl",
+      "gained": 1084
     },
     {
       "name": "impeccable",
-      "gained": 994
+      "gained": 997
     },
     {
       "name": "ui-ux-pro-max-skill",
-      "gained": 921
+      "gained": 814
     }
   ],
   "ticker": [],
