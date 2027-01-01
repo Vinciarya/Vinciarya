@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-31",
-  "edition": 455,
+  "generated": "2027-01-01",
+  "edition": 456,
   "lead": {
     "headline": "ORCA SURGES TO #1 ON GITHUB",
     "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 2,784 stars in the last day to reach 227,216 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 1,646 stars in the last day to reach 228,862 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "source": "stablyai/orca",
     "url": "https://github.com/stablyai/orca"
   },
@@ -12,52 +12,52 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "How LLMs work, an intuitive and visual guide",
-        "meta": "998 pts",
-        "desc": "jonathanlhuang.com \u00b7 213 comments",
-        "url": "https://www.jonathanlhuang.com/llms/"
+        "title": "Claude Sift Beacon Evidence",
+        "meta": "893 pts",
+        "desc": "github.com \u00b7 608 comments",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
       },
       {
         "kind": "hn",
-        "title": "Shrooms.md \u2013 recreational drugs for your agent",
-        "meta": "548 pts",
-        "desc": "github.com \u00b7 162 comments",
-        "url": "https://github.com/xraymemory/shrooms.md"
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "meta": "840 pts",
+        "desc": "river.ai \u00b7 201 comments",
+        "url": "https://river.ai/river-1-base"
       },
       {
         "kind": "hn",
-        "title": "SpaceX used Anthropic AI to train Grok",
-        "meta": "513 pts",
-        "desc": "nytimes.com \u00b7 417 comments",
-        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "meta": "388 pts",
+        "desc": "twitter.com \u00b7 154 comments",
+        "url": "https://twitter.com/thdxr/status/2138493207973376212"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+1,449\u2605",
+        "meta": "+1,033\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "kind": "trending",
-        "title": "morluto/rea",
-        "meta": "+1,438\u2605",
-        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-        "url": "https://github.com/morluto/rea"
-      },
-      {
-        "kind": "trending",
         "title": "pingdotgg/t3code",
-        "meta": "+1,244\u2605",
+        "meta": "+982\u2605",
         "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
         "url": "https://github.com/pingdotgg/t3code"
       },
       {
         "kind": "trending",
+        "title": "morluto/rea",
+        "meta": "+962\u2605",
+        "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+        "url": "https://github.com/morluto/rea"
+      },
+      {
+        "kind": "trending",
         "title": "firecrawl/firecrawl",
-        "meta": "+1,084\u2605",
+        "meta": "+885\u2605",
         "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "url": "https://github.com/firecrawl/firecrawl"
       }
@@ -65,66 +65,66 @@
     "hn": [
       {
         "kind": "hn",
-        "title": "Ladybird is now available for Windows",
-        "meta": "1129 pts",
-        "desc": "ladybird.org \u00b7 520 comments",
-        "url": "https://ladybird.org/posts/windows-alpha/"
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "meta": "1399 pts",
+        "desc": "mooth.ai \u00b7 484 comments",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
       },
       {
         "kind": "hn",
-        "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-        "meta": "567 pts",
-        "desc": "washingtonpost.com \u00b7 295 comments",
-        "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+        "title": "Grok 5",
+        "meta": "965 pts",
+        "desc": "spacexsi.com \u00b7 666 comments",
+        "url": "https://spacexsi.com/news/grok-5"
       },
       {
         "kind": "hn",
-        "title": "Cryptographic Algorithm Transitions",
-        "meta": "559 pts",
-        "desc": "csrc.nist.gov \u00b7 346 comments",
-        "url": "https://csrc.nist.gov/projects/crypto-transitions"
+        "title": "Tell HN: Happy New Year",
+        "meta": "745 pts",
+        "desc": "news.ycombinator.com \u00b7 255 comments",
+        "url": "https://news.ycombinator.com/item?id=51130763"
       },
       {
         "kind": "hn",
-        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-        "meta": "497 pts",
-        "desc": "reddit.com \u00b7 125 comments",
-        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+        "meta": "565 pts",
+        "desc": "news.ycombinator.com \u00b7 409 comments",
+        "url": "https://news.ycombinator.com/item?id=51139671"
       }
     ],
     "launches": [
       {
         "kind": "rising",
-        "title": "anomalyco/bloodshot",
-        "meta": "8.0k\u2605",
-        "desc": "A code-first film studio written in Blood",
-        "url": "https://github.com/anomalyco/bloodshot"
-      },
-      {
-        "kind": "rising",
-        "title": "context-dot-dev/blood-browser",
-        "meta": "5.7k\u2605",
-        "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "url": "https://github.com/context-dot-dev/blood-browser"
+        "title": "everettjf/PocketNT",
+        "meta": "4.7k\u2605",
+        "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "url": "https://github.com/everettjf/PocketNT"
       },
       {
         "kind": "rising",
         "title": "zhinea/tinydroid",
-        "meta": "4.0k\u2605",
+        "meta": "4.7k\u2605",
         "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
         "url": "https://github.com/zhinea/tinydroid"
       },
       {
         "kind": "rising",
-        "title": "everettjf/PocketNT",
-        "meta": "3.7k\u2605",
-        "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-        "url": "https://github.com/everettjf/PocketNT"
+        "title": "DeadInternetStudios/wet-pixels",
+        "meta": "4.4k\u2605",
+        "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels"
+      },
+      {
+        "kind": "rising",
+        "title": "NarYuki/Droidmony",
+        "meta": "3.4k\u2605",
+        "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+        "url": "https://github.com/NarYuki/Droidmony"
       }
     ]
   },
   "notes": {
-    "ai": "3 of 7 AI stories, past 24 hours",
+    "ai": "3 of 8 AI stories, past 24 hours",
     "trending": "Stars gained in the last 24h",
     "hn": "Top 4 of 20 stories, past 24 hours",
     "launches": "0 Show HN \u00b7 4 new repos"
@@ -132,35 +132,35 @@
   "market": [
     {
       "name": "orca",
-      "gained": 2784
+      "gained": 1646
     },
     {
       "name": "skills",
-      "gained": 1449
+      "gained": 1033
     },
     {
-      "name": "rea",
-      "gained": 1438
+      "name": "PocketNT",
+      "gained": 1010
     },
     {
       "name": "t3code",
-      "gained": 1244
+      "gained": 982
     },
     {
-      "name": "tinydroid",
-      "gained": 1110
+      "name": "rea",
+      "gained": 962
     },
     {
       "name": "firecrawl",
-      "gained": 1084
+      "gained": 885
     },
     {
-      "name": "impeccable",
-      "gained": 997
+      "name": "gitignore",
+      "gained": 751
     },
     {
-      "name": "ui-ux-pro-max-skill",
-      "gained": 814
+      "name": "tinydroid",
+      "gained": 698
     }
   ],
   "ticker": [],
