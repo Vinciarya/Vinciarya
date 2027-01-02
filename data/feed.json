@@ -1,10 +1,10 @@
 {
-  "generated": "2027-01-01",
-  "edition": 456,
+  "generated": "2027-01-02",
+  "edition": 457,
   "lead": {
     "headline": "ORCA SURGES TO #1 ON GITHUB",
     "deck": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy,",
-    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 1,646 stars in the last day to reach 228,862 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "body": "stablyai/orca is today's fastest-growing repository on GitHub, gaining 1,692 stars in the last day to reach 230,554 total. Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "source": "stablyai/orca",
     "url": "https://github.com/stablyai/orca"
   },
@@ -12,112 +12,112 @@
     "ai": [
       {
         "kind": "hn",
-        "title": "Claude Sift Beacon Evidence",
-        "meta": "893 pts",
-        "desc": "github.com \u00b7 608 comments",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        "title": "Ask HN: What career will you switch to when AI replaces developers?",
+        "meta": "541 pts",
+        "desc": "news.ycombinator.com \u00b7 1073 comments",
+        "url": "https://news.ycombinator.com/item?id=51146328"
       },
       {
         "kind": "hn",
-        "title": "River-1-Base: 2.66T-parameter open-weight model",
-        "meta": "840 pts",
-        "desc": "river.ai \u00b7 201 comments",
-        "url": "https://river.ai/river-1-base"
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "meta": "513 pts",
+        "desc": "news.ycombinator.com \u00b7 459 comments",
+        "url": "https://news.ycombinator.com/item?id=51147014"
       },
       {
         "kind": "hn",
-        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-        "meta": "388 pts",
-        "desc": "twitter.com \u00b7 154 comments",
-        "url": "https://twitter.com/thdxr/status/2138493207973376212"
+        "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+        "meta": "452 pts",
+        "desc": "thereader.mitpress.mit.edu \u00b7 398 comments",
+        "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/"
       }
     ],
     "trending": [
       {
         "kind": "trending",
         "title": "mattpocock/skills",
-        "meta": "+1,033\u2605",
+        "meta": "+1,391\u2605",
         "desc": "Skills for Real Engineers. Straight from my .agents directory.",
         "url": "https://github.com/mattpocock/skills"
       },
       {
         "kind": "trending",
-        "title": "pingdotgg/t3code",
-        "meta": "+982\u2605",
-        "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-        "url": "https://github.com/pingdotgg/t3code"
-      },
-      {
-        "kind": "trending",
         "title": "morluto/rea",
-        "meta": "+962\u2605",
+        "meta": "+1,258\u2605",
         "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea"
       },
       {
         "kind": "trending",
         "title": "firecrawl/firecrawl",
-        "meta": "+885\u2605",
+        "meta": "+1,035\u2605",
         "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "url": "https://github.com/firecrawl/firecrawl"
+      },
+      {
+        "kind": "trending",
+        "title": "pingdotgg/t3code",
+        "meta": "+1,013\u2605",
+        "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "url": "https://github.com/pingdotgg/t3code"
       }
     ],
     "hn": [
       {
         "kind": "hn",
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "meta": "1399 pts",
-        "desc": "mooth.ai \u00b7 484 comments",
-        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        "title": "localhost has automatic subdomains",
+        "meta": "959 pts",
+        "desc": "charemza.name \u00b7 211 comments",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
       },
       {
         "kind": "hn",
-        "title": "Grok 5",
-        "meta": "965 pts",
-        "desc": "spacexsi.com \u00b7 666 comments",
-        "url": "https://spacexsi.com/news/grok-5"
+        "title": "TRELLIS.3",
+        "meta": "789 pts",
+        "desc": "microsoft.github.io \u00b7 251 comments",
+        "url": "https://microsoft.github.io/TRELLIS.3/"
       },
       {
         "kind": "hn",
-        "title": "Tell HN: Happy New Year",
-        "meta": "745 pts",
-        "desc": "news.ycombinator.com \u00b7 255 comments",
-        "url": "https://news.ycombinator.com/item?id=51130763"
+        "title": "What if the bottleneck is software demand, not supply?",
+        "meta": "583 pts",
+        "desc": "codemanship.wordpress.com \u00b7 507 comments",
+        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
       },
       {
         "kind": "hn",
-        "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-        "meta": "565 pts",
-        "desc": "news.ycombinator.com \u00b7 409 comments",
-        "url": "https://news.ycombinator.com/item?id=51139671"
+        "title": "Stewart Brand has died",
+        "meta": "465 pts",
+        "desc": "nytimes.com \u00b7 76 comments",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
       }
     ],
     "launches": [
       {
-        "kind": "rising",
-        "title": "everettjf/PocketNT",
-        "meta": "4.7k\u2605",
-        "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-        "url": "https://github.com/everettjf/PocketNT"
+        "kind": "hn",
+        "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+        "meta": "232 pts",
+        "desc": "ooopsie.dev \u00b7 103 comments",
+        "url": "https://ooopsie.dev/"
       },
       {
         "kind": "rising",
         "title": "zhinea/tinydroid",
-        "meta": "4.7k\u2605",
+        "meta": "5.7k\u2605",
         "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
         "url": "https://github.com/zhinea/tinydroid"
       },
       {
         "kind": "rising",
         "title": "DeadInternetStudios/wet-pixels",
-        "meta": "4.4k\u2605",
+        "meta": "5.6k\u2605",
         "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
         "url": "https://github.com/DeadInternetStudios/wet-pixels"
       },
       {
         "kind": "rising",
         "title": "NarYuki/Droidmony",
-        "meta": "3.4k\u2605",
+        "meta": "3.7k\u2605",
         "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
         "url": "https://github.com/NarYuki/Droidmony"
       }
@@ -125,42 +125,42 @@
   },
   "notes": {
     "ai": "3 of 8 AI stories, past 24 hours",
-    "trending": "Stars gained in the last 24h",
+    "trending": "Stars gained in the last 23h",
     "hn": "Top 4 of 20 stories, past 24 hours",
-    "launches": "0 Show HN \u00b7 4 new repos"
+    "launches": "1 Show HN \u00b7 3 new repos"
   },
   "market": [
     {
       "name": "orca",
-      "gained": 1646
+      "gained": 1692
     },
     {
       "name": "skills",
-      "gained": 1033
-    },
-    {
-      "name": "PocketNT",
-      "gained": 1010
-    },
-    {
-      "name": "t3code",
-      "gained": 982
+      "gained": 1391
     },
     {
       "name": "rea",
-      "gained": 962
+      "gained": 1258
     },
     {
-      "name": "firecrawl",
-      "gained": 885
-    },
-    {
-      "name": "gitignore",
-      "gained": 751
+      "name": "wet-pixels",
+      "gained": 1220
     },
     {
       "name": "tinydroid",
-      "gained": 698
+      "gained": 1039
+    },
+    {
+      "name": "firecrawl",
+      "gained": 1035
+    },
+    {
+      "name": "t3code",
+      "gained": 1013
+    },
+    {
+      "name": "hyperframes",
+      "gained": 633
     }
   ],
   "ticker": [],
